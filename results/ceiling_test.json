@@ -1,0 +1,69 @@
+{
+ "split": "test",
+ "n": 119,
+ "pool": {
+  "10": {
+   "hit": 0.832,
+   "span_recall": 0.676,
+   "coverage": 0.629
+  },
+  "20": {
+   "hit": 0.924,
+   "span_recall": 0.811,
+   "coverage": 0.76
+  },
+  "40": {
+   "hit": 0.958,
+   "span_recall": 0.87,
+   "coverage": 0.834
+  },
+  "80": {
+   "hit": 0.975,
+   "span_recall": 0.929,
+   "coverage": 0.91
+  },
+  "160": {
+   "hit": 0.992,
+   "span_recall": 0.961,
+   "coverage": 0.953
+  }
+ },
+ "oracle_budget": {
+  "3000": {
+   "hit": 1.0,
+   "span_recall": 0.986,
+   "coverage": 0.984,
+   "share_with_gold_longer_than_budget": 0.05
+  },
+  "4500": {
+   "hit": 1.0,
+   "span_recall": 0.998,
+   "coverage": 0.996,
+   "share_with_gold_longer_than_budget": 0.017
+  },
+  "6000": {
+   "hit": 1.0,
+   "span_recall": 1.0,
+   "coverage": 1.0,
+   "share_with_gold_longer_than_budget": 0.0
+  }
+ },
+ "misses_at_80": [
+  [
+   "q0155",
+   "Termination For Convenience"
+  ],
+  [
+   "q0286",
+   "Volume Restriction"
+  ],
+  [
+   "q0287",
+   "Volume Restriction"
+  ]
+ ],
+ "miss_categories": {
+  "Termination For Convenience": 1,
+  "Volume Restriction": 2
+ }
+}

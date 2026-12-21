@@ -1,0 +1,74 @@
+{
+ "split": "dev",
+ "n": 60,
+ "pool": {
+  "10": {
+   "hit": 0.8,
+   "span_recall": 0.707,
+   "coverage": 0.661
+  },
+  "20": {
+   "hit": 0.833,
+   "span_recall": 0.784,
+   "coverage": 0.751
+  },
+  "40": {
+   "hit": 0.85,
+   "span_recall": 0.815,
+   "coverage": 0.793
+  },
+  "80": {
+   "hit": 0.933,
+   "span_recall": 0.915,
+   "coverage": 0.905
+  },
+  "160": {
+   "hit": 1.0,
+   "span_recall": 0.984,
+   "coverage": 0.984
+  }
+ },
+ "oracle_budget": {
+  "3000": {
+   "hit": 1.0,
+   "span_recall": 0.982,
+   "coverage": 0.984,
+   "share_with_gold_longer_than_budget": 0.033
+  },
+  "4500": {
+   "hit": 1.0,
+   "span_recall": 0.99,
+   "coverage": 0.992,
+   "share_with_gold_longer_than_budget": 0.017
+  },
+  "6000": {
+   "hit": 1.0,
+   "span_recall": 0.99,
+   "coverage": 0.994,
+   "share_with_gold_longer_than_budget": 0.017
+  }
+ },
+ "misses_at_80": [
+  [
+   "q0000",
+   "Governing Law"
+  ],
+  [
+   "q0044",
+   "Warranty Duration"
+  ],
+  [
+   "q0085",
+   "Liquidated Damages"
+  ],
+  [
+   "q0086",
+   "Liquidated Damages"
+  ]
+ ],
+ "miss_categories": {
+  "Governing Law": 1,
+  "Warranty Duration": 1,
+  "Liquidated Damages": 2
+ }
+}

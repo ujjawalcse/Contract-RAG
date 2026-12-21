@@ -1,0 +1,837 @@
+{
+ "args": {
+  "split": "test",
+  "limit": null,
+  "size": 400,
+  "overlap": 0,
+  "budget": 3000,
+  "gen_model": "gemini-3.1-flash-lite",
+  "judge_model": "gemini-3.5-flash-lite",
+  "workers": 6,
+  "stub": false,
+  "prompt": "generation_v1",
+  "only_ids": "q0109,q0130,q0133,q0135,q0157,q0164,q0166,q0167,q0186,q0229,q0234,q0242,q0245,q0271,q0272,q0274,q0281,q0288,q0297,q0298,q0300,q0301,q0302",
+  "tag": "subset"
+ },
+ "summary": {
+  "answerable_n": 23,
+  "unanswerable_n": 0,
+  "answerable_answered": 22,
+  "answerable_false_abstain": 1,
+  "answerable_invalid": 0,
+  "correct": 5,
+  "partial": 12,
+  "incorrect": 5,
+  "unanswerable_abstained": 0,
+  "unanswerable_answered": 0,
+  "unanswerable_answered_supported": 0,
+  "unanswerable_answered_unsupported": 0,
+  "answerable_answers_unsupported": 1,
+  "faithfulness_mean": 0.977,
+  "faithful_answers_all_claims": "21/22 = 95.5%",
+  "citation_validity_mean": 0.948,
+  "usage": {
+   "calls": 45,
+   "cached": 0,
+   "input_tokens": 81208,
+   "output_tokens": 10546,
+   "retries": 1
+  },
+  "errors": 0
+ },
+ "records": [
+  {
+   "id": "q0109",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "Can either party assign the Niceltd outsourcing agreement to a third party without consent?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "No, neither party may assign the agreement without consent, as the contract states that neither party shall sell, transfer, assign, sub-contract, or otherwise dispose of any rights, privileges, duties, or obligations under the agreement. However, NICE has a specific exception allowing it to assign its rights, privileges, duties, and obligations to any NICE Affiliate at its discretion, provided NICE remains jointly and severally responsible for the assigned obligations.",
+   "citations_valid": 0.5,
+   "n_blocks": 8,
+   "chars": 2831,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "No, neither party may assign the agreement without consent",
+      "supported": true
+     },
+     {
+      "claim": "the contract states that neither party shall sell, transfer, assign, sub-contract, or otherwise dispose of any rights, privileges, duties, or obligations under the agreement",
+      "supported": true
+     },
+     {
+      "claim": "However, NICE has a specific exception allowing it to assign its rights, privileges, duties, and obligations to any NICE Affiliate at its discretion",
+      "supported": true
+     },
+     {
+      "claim": "provided NICE remains jointly and severally responsible for the assigned obligations",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately reflects the contract excerpts stating that neither party can assign without consent, while correctly noting NICE's exception regarding affiliates."
+   }
+  },
+  {
+   "id": "q0130",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "What audit or inspection rights are provided in the Netgear distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "NETGEAR may request access to information about the Distributor's business that is reasonably required to ensure compliance with the Agreement. The Distributor must grant a NETGEAR representative the right to visit the Distributor's place of business during normal business hours at a mutually agreed upon time to examine such information.",
+   "citations_valid": 1.0,
+   "n_blocks": 11,
+   "chars": 2947,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "NETGEAR may request access to information about the Distributor's business that is reasonably required to ensure compliance with the Agreement.",
+      "supported": true
+     },
+     {
+      "claim": "The Distributor must grant a NETGEAR representative the right to visit the Distributor's place of business during normal business hours at a mutually agreed upon time to examine such information.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer accurately reflects part of the audit rights in the text, but omits the second paragraph of the gold standard regarding record reviews."
+   }
+  },
+  {
+   "id": "q0133",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "What audit or inspection rights are provided in the Operaltd service agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement provides two types of inspection or review rights: 1) PC Financial has the right to continuously review and assess the services provided by Mobimagic and provide suggestions; and 2) if a difference between the parties remains undetermined after reasonable efforts to negotiate, an independent third party, such as an external auditor, may be employed to conduct an inspection, with costs borne by the parties according to their respective faults.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2832,
+   "retrieval_hit": false,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The agreement provides that PC Financial has the right to continuously review and assess the services provided by Mobimagic and provide suggestions.",
+      "supported": true
+     },
+     {
+      "claim": "The agreement provides that if a difference between the parties remains undetermined after reasonable efforts to negotiate, an independent third party, such as an external auditor, may be employed to conduct an inspection.",
+      "supported": true
+     },
+     {
+      "claim": "The costs of the third-party inspection shall be borne by the parties according to their respective faults.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "incorrect",
+    "reason": "The answer misses the specific audit and inspection rights granted to the Reserve Bank of India as stated in the GOLD clause, focusing instead on other review provisions."
+   }
+  },
+  {
+   "id": "q0135",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "What audit or inspection rights are provided in the Dynamexinc transportation services agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement provides for procedures including spot checks and inspections to ensure services are provided as required and in accordance with industry standards. However, the parties agree that neither Dynamex nor Purolator has any obligation or duty to open for prior inspection any freight tendered to Dynamex under the agreement.",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2912,
+   "retrieval_hit": false,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The agreement provides for procedures including spot checks and inspections to ensure services are provided as required and in accordance with industry standards.",
+      "supported": true
+     },
+     {
+      "claim": "The parties agree that neither Dynamex nor Purolator has any obligation or duty to open for prior inspection any freight tendered to Dynamex under the agreement.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer correctly identifies inspection and spot check procedures and the freight inspection exception from the text, but misses the primary audit and data validation right specified in the GOLD clause."
+   }
+  },
+  {
+   "id": "q0157",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate the Mplxlp transportation services agreement without cause?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The provided excerpts do not explicitly state that a party may terminate the agreement without cause, and they specify that the agreement may not be terminated except as expressly provided therein. One excerpt mentions that if Shipper decides to terminate after the Effective Date but prior to the commencement of transportation service on the Pipeline, it must notify MPL within one hundred and eighty (180) days of the Project's in-service date.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2830,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The provided excerpts do not explicitly state that a party may terminate the agreement without cause.",
+      "supported": true
+     },
+     {
+      "claim": "The excerpts specify that the agreement may not be terminated except as expressly provided therein.",
+      "supported": true
+     },
+     {
+      "claim": "One excerpt mentions that if Shipper decides to terminate after the Effective Date but prior to the commencement of transportation service on the Pipeline, it must notify MPL within one hundred and eighty (180) days of the Project's in-service date.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately reflects that the agreement can only be terminated as expressly provided (such as prior to service commencement under specific conditions), capturing the substance of the gold standard clause correctly."
+   }
+  },
+  {
+   "id": "q0164",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "What insurance must be maintained under the Wppplc service agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Executive is entitled to membership of a Group income protection plan and life assurance cover, which the Company pays for [4]. Additionally, the Executive may be entitled to the benefit of cover under such directors and officers liability insurance policy as the Company may maintain from time to time [3]. The Company has the right at its sole discretion to alter, cease, or not replace any insurance scheme or cover at any time [1].",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2849,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The Executive is entitled to membership of a Group income protection plan and life assurance cover, which the Company pays for.",
+      "supported": true
+     },
+     {
+      "claim": "Additionally, the Executive may be entitled to the benefit of cover under such directors and officers liability insurance policy as the Company may maintain from time to time.",
+      "supported": true
+     },
+     {
+      "claim": "The Company has the right at its sole discretion to alter, cease, or not replace any insurance scheme or cover at any time.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer identifies the group income protection, life assurance, and D&O insurance mentioned in the excerpts, but omits the private medical insurance scheme and the conditions/rules stated in the GOLD text."
+   }
+  },
+  {
+   "id": "q0166",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "What insurance must be maintained under the Cardlytics maintenance agreement (no. 1)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, the Supplier must maintain the following insurance: 1) Employers' Liability Insurance with a limit of $1,000,000 per accident for bodily injury and $1,000,000 per employee/aggregate for disease; 2) Commercial General Liability Insurance with a minimum combined single limit of $1,000,000 per occurrence and $2,000,000 aggregate for bodily injury, death, property damage, and personal injury, covering infringement of Intellectual Property Rights, products/completed operations, and contractual liability; 3) Business Automobile Liability Insurance covering all owned, hired, and non-owned vehicles and equipment with a minimum combined single limit of $1,000,000; and 4) Fidelity Bond or Crime coverage for dishonest acts of employees in a minimum amount of $5,000,000. Additionally, the agreement references coverage for liabilities arising from errors and omissions in rendering computer or information technology services, though the specific policy name is not provided in the excerpts.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2915,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Under the agreement, the Supplier must maintain Employers' Liability Insurance with a limit of $1,000,000 per accident for bodily injury and $1,000,000 per employee/aggregate for disease.",
+      "supported": true
+     },
+     {
+      "claim": "The Supplier must maintain Commercial General Liability Insurance with a minimum combined single limit of $1,000,000 per occurrence and $2,000,000 aggregate for bodily injury, death, property damage, and personal injury, covering infringement of Intellectual Property Rights, products/completed operations, and contractual liability.",
+      "supported": true
+     },
+     {
+      "claim": "The Supplier must maintain Business Automobile Liability Insurance covering all owned, hired, and non-owned vehicles and equipment with a minimum combined single limit of $1,000,000.",
+      "supported": true
+     },
+     {
+      "claim": "The Supplier must maintain Fidelity Bond or Crime coverage for dishonest acts of employees in a minimum amount of $5,000,000.",
+      "supported": true
+     },
+     {
+      "claim": "The agreement references coverage for liabilities arising from errors and omissions in rendering computer or information technology services, though the specific policy name is not provided in the excerpts.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately summarizes the required insurance types and limits found in the excerpts and matches the substance of the GOLD standard."
+   }
+  },
+  {
+   "id": "q0167",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "What insurance must be maintained under the Biofronteraag supply agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Each party (Supplier and CUTANEA) must maintain, at its sole cost and expense, Commercial General Liability Insurance and Product Liability Insurance. Both types of insurance must be from carriers with an A.M. Best rating of A. Commercial General Liability Insurance must include Product Recall, Bodily Injury, and Property Damage coverage, with a combined single limit of not less than $[***] per occurrence and $[***] in the aggregate annually (which may be secured via a combination of primary and excess/umbrella policies). Product Liability Insurance must have a combined single limit of not less than $[***] per occurrence and in the aggregate annually. These policies must be maintained throughout the Term and for three years following expiration or termination (if on a claims-made basis). Additionally, Supplier must use commercially reasonable efforts to cause any subcontractors or agents to hold at least these minimum coverages.",
+   "citations_valid": 1.0,
+   "n_blocks": 14,
+   "chars": 2973,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Each party (Supplier and CUTANEA) must maintain, at its sole cost and expense, Commercial General Liability Insurance and Product Liability Insurance.",
+      "supported": true
+     },
+     {
+      "claim": "Both types of insurance must be from carriers with an A.M. Best rating of A.",
+      "supported": true
+     },
+     {
+      "claim": "Commercial General Liability Insurance must include Product Recall, Bodily Injury, and Property Damage coverage, with a combined single limit of not less than $[***] per occurrence and $[***] in the aggregate annually (which may be secured via a combination of primary and excess/umbrella policies).",
+      "supported": true
+     },
+     {
+      "claim": "Product Liability Insurance must have a combined single limit of not less than $[***] per occurrence and in the aggregate annually.",
+      "supported": true
+     },
+     {
+      "claim": "These policies must be maintained throughout the Term and for three years following expiration or termination (if on a claims-made basis).",
+      "supported": true
+     },
+     {
+      "claim": "Additionally, Supplier must use commercially reasonable efforts to cause any subcontractors or agents to hold at least these minimum coverages.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately and comprehensively summarizes all insurance requirements stated in the contract excerpts without any material omissions or errors."
+   }
+  },
+  {
+   "id": "q0186",
+   "type": "scoped_answerable",
+   "category": "Post-Termination Services",
+   "question": "What must the parties do after the Staar Surgical distributor agreement ends (transition or wind-down duties)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Upon expiration or termination of the agreement, the Distributor is required to transfer to STAAR (or its nominee) all right and title to all sponsorships, import licenses, or permits that govern the importation and resale of the Products into the Territory.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2794,
+   "retrieval_hit": false,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Upon expiration or termination of the agreement, the Distributor is required to transfer to STAAR (or its nominee) all right and title to all sponsorships, import licenses, or permits that govern the importation and resale of the Products into the Territory.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer is fully supported by excerpt [1] but is partial against the GOLD standard because it omits several other required transition duties such as paying sums due, fulfilling accepted orders, returning property, repurchasing inventory, and ceasing trademark use."
+   }
+  },
+  {
+   "id": "q0229",
+   "type": "scoped_answerable",
+   "category": "Change Of Control",
+   "question": "What happens under the Ofgbancorp outsourcing agreement if a party undergoes a change of control?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "If a Change in Control occurs with respect to the Customer, Metavante agrees to continue to provide Services under the Agreement.",
+   "citations_valid": 1.0,
+   "n_blocks": 9,
+   "chars": 2742,
+   "retrieval_hit": false,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "If a Change in Control occurs with respect to the Customer, Metavante agrees to continue to provide Services under the Agreement.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer correctly states that Metavante will continue to provide services, but omits the material limitations regarding the entities and the account volume caps specified in the contract and gold text."
+   }
+  },
+  {
+   "id": "q0234",
+   "type": "scoped_answerable",
+   "category": "Change Of Control",
+   "question": "What happens under the West Pharmaceutical Services supply agreement if a party undergoes a change of control?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "If a party undergoes a Change of Control, the Affected Party must notify the other party without delay if it becomes aware of the change within the following three (3) months and provide sufficient information for the other party to assess the impact on the other party, its Affiliates, the Affected Party's creditworthiness, and the Affected Party's ability to perform its obligations. If the other party concludes in its sole discretion that the Change of Control may materially and adversely affect its or its Affiliates' business, it may (but is not obliged to) terminate the Agreement forthwith upon notice to the Affected Party, without prejudice to accrued rights and obligations.",
+   "citations_valid": 1.0,
+   "n_blocks": 9,
+   "chars": 2918,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "If a party undergoes a Change of Control, the Affected Party must notify the other party without delay if it becomes aware of the change within the following three (3) months",
+      "supported": true
+     },
+     {
+      "claim": "and provide sufficient information for the other party to assess the impact on the other party, its Affiliates, the Affected Party's creditworthiness, and the Affected Party's ability to perform its obligations.",
+      "supported": true
+     },
+     {
+      "claim": "If the other party concludes in its sole discretion that the Change of Control may materially and adversely affect its or its Affiliates' business,",
+      "supported": true
+     },
+     {
+      "claim": "it may (but is not obliged to) terminate the Agreement forthwith upon notice to the Affected Party, without prejudice to accrued rights and obligations.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "incorrect",
+    "reason": "The answer addresses Change of Control, but the GOLD standard addresses Change in Circumstances from a different section of the agreement."
+   }
+  },
+  {
+   "id": "q0242",
+   "type": "scoped_answerable",
+   "category": "Uncapped Liability",
+   "question": "Are there liabilities under the Sonos manufacturing agreement that are not subject to any cap?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding whether there are liabilities under the Sonos manufacturing agreement that are not subject to any cap.",
+   "citations_valid": null,
+   "n_blocks": 9,
+   "chars": 2668,
+   "retrieval_hit": false
+  },
+  {
+   "id": "q0245",
+   "type": "scoped_answerable",
+   "category": "Uncapped Liability",
+   "question": "Are there liabilities under the Scansource distributor agreement (no. 1) that are not subject to any cap?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The provided excerpts do not explicitly list specific liabilities that are excluded from the liability cap, though they note that amounts due for products and services purchased for which no bona fide dispute exists are excluded from the general limitation of liability.",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2908,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 0.5,
+    "claims": [
+     {
+      "claim": "The provided excerpts do not explicitly list specific liabilities that are excluded from the liability cap",
+      "supported": false
+     },
+     {
+      "claim": "amounts due for products and services purchased for which no bona fide dispute exists are excluded from the general limitation of liability",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer correctly identifies that undisputed amounts due for products and services are excluded, but it misses other exclusions present in the gold text such as breach of Section 9 or Exhibit C."
+   }
+  },
+  {
+   "id": "q0271",
+   "type": "scoped_answerable",
+   "category": "Revenue/Profit Sharing",
+   "question": "How are revenues or profits shared under the Kubient master services agreement (Part2)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Revenue sharing is determined by the type of revenue and whether it falls below or above a specified threshold, as detailed in Schedule 1. For Programmatic/Display revenue, the split is 90% (Customer) and 10% (Kubient) below the $300,000.00 threshold, and 50% (Customer) and 50% (Kubient) above it. For Video revenue, the split is 100% (Customer) and 0% (Kubient) below the $30,000.00 threshold, and 50% (Customer) and 50% (Kubient) above it. For Direct Deals (Undertone), the split is 100% (Customer) and 0% (Kubient) below the threshold, and 50% (Customer) and 50% (Kubient) above it. Schedule 1 supersedes the flat fee and Initial Revenue Share set forth in Exhibit A. Kubient has no right to or interest in revenue generated from Nativo (except for new Direct Deals introduced by Kubient that generate Net Revenue), \"Above Threshold\" Native ad-based revenue generated by Taboola, or Direct Deals with Regions Bank, Undertone, or Healthgrades.",
+   "citations_valid": 1.0,
+   "n_blocks": 9,
+   "chars": 2896,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Revenue sharing is determined by the type of revenue and whether it falls below or above a specified threshold, as detailed in Schedule 1.",
+      "supported": true
+     },
+     {
+      "claim": "For Programmatic/Display revenue, the split is 90% (Customer) and 10% (Kubient) below the $300,000.00 threshold, and 50% (Customer) and 50% (Kubient) above it.",
+      "supported": true
+     },
+     {
+      "claim": "For Video revenue, the split is 100% (Customer) and 0% (Kubient) below the $30,000.00 threshold, and 50% (Customer) and 50% (Kubient) above it.",
+      "supported": true
+     },
+     {
+      "claim": "For Direct Deals (Undertone), the split is 100% (Customer) and 0% (Kubient) below the threshold, and 50% (Customer) and 50% (Kubient) above it.",
+      "supported": true
+     },
+     {
+      "claim": "Schedule 1 supersedes the flat fee and Initial Revenue Share set forth in Exhibit A.",
+      "supported": true
+     },
+     {
+      "claim": "Kubient has no right to or interest in revenue generated from Nativo (except for new Direct Deals introduced by Kubient that generate Net Revenue), \"Above Threshold\" Native ad-based revenue generated by Taboola, or Direct Deals with Regions Bank, Undertone, or Healthgrades.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer accurately reflects the specific splits and exclusions mentioned in the provided excerpts, but it misses several other revenue categories and the general revenue sharing preamble present in the complete GOLD text."
+   }
+  },
+  {
+   "id": "q0272",
+   "type": "scoped_answerable",
+   "category": "Revenue/Profit Sharing",
+   "question": "How are revenues or profits shared under the Zounds Hearing manufacturing design marketing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The provided excerpts do not describe a general profit or revenue sharing arrangement. However, they state that when the parties assist each other with marketing, a marketing fee will be associated with that assistance, which the parties must mutually agree upon in a separate document. In some cases, this marketing fee may be a percentage of the margin received by the other party.",
+   "citations_valid": 1.0,
+   "n_blocks": 13,
+   "chars": 2938,
+   "retrieval_hit": false,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The provided excerpts do not describe a general profit or revenue sharing arrangement.",
+      "supported": true
+     },
+     {
+      "claim": "When the parties assist each other with marketing, a marketing fee will be associated with that assistance.",
+      "supported": true
+     },
+     {
+      "claim": "The parties must mutually agree upon the marketing fee in a separate document.",
+      "supported": true
+     },
+     {
+      "claim": "In some cases, this marketing fee may be a percentage of the margin received by the other party.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "incorrect",
+    "reason": "The answer fails to mention the substantial royalty payments and product cost sharing described in the GOLD text, incorrectly concluding that the excerpts do not describe revenue/profit sharing beyond marketing fees."
+   }
+  },
+  {
+   "id": "q0274",
+   "type": "scoped_answerable",
+   "category": "Revenue/Profit Sharing",
+   "question": "How are revenues or profits shared under the Smart Rx Systems distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Net Income, defined as total Customer revenue collections less all incurred expenses, is split 40% to A3 Development Group, LLC and 60% to Smart RX Systems, Inc. Profits from the operation of the business are calculated according to the methodology in Section 4.1 or as otherwise mutually agreed upon in writing by the parties.",
+   "citations_valid": 1.0,
+   "n_blocks": 11,
+   "chars": 2927,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Net Income is defined as total Customer revenue collections less all incurred expenses.",
+      "supported": true
+     },
+     {
+      "claim": "The balance is split 40% to A3 Development Group, LLC and 60% to Smart RX Systems, Inc.",
+      "supported": true
+     },
+     {
+      "claim": "Profits from the operation of the business are calculated according to the methodology in Section 4.1 or as otherwise mutually agreed upon in writing by the parties.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer correctly identifies the net income split and profit calculation methodology mentioned in the excerpts, but omits other revenue and profit sharing provisions detailed in the GOLD text such as the Master Distributor Override and management fees."
+   }
+  },
+  {
+   "id": "q0281",
+   "type": "scoped_answerable",
+   "category": "Liquidated Damages",
+   "question": "Does the Niceltd outsourcing agreement specify liquidated damages?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes, the agreement specifies liquidated damages for delays in the delivery of a Product. NICE is entitled to 1% of the Product Price for a delay of 3 to 5 days, and the total liquidated damages under Section 5.3 shall not exceed 5% of the Product Price.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2955,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The agreement specifies liquidated damages for delays in the delivery of a Product.",
+      "supported": true
+     },
+     {
+      "claim": "NICE is entitled to 1% of the Product Price for a delay of 3 to 5 days.",
+      "supported": true
+     },
+     {
+      "claim": "The total liquidated damages under Section 5.3 shall not exceed 5% of the Product Price.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately reflects the provisions on liquidated damages found in the excerpts and matches the core elements of the gold clauses."
+   }
+  },
+  {
+   "id": "q0288",
+   "type": "scoped_answerable",
+   "category": "Volume Restriction",
+   "question": "Are there volume restrictions in the Mplxlp transportation services agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement establishes a \"Quarterly Volume Commitment\" and a \"Monthly Commitment\" for shippers, and provides mechanisms for shippers to increase their volume commitments, such as through \"Additional Volume Commitments\" or \"Pre-Service Increase Requests.\" The agreement also specifies that if Shipper deliveries exceed the Quarterly Volume Commitment, the Shipper may apply Prepaid Transportation Credits, and it defines a \"Deficiency Volume\" if deliveries are less than the Quarterly Volume Commitment.",
+   "citations_valid": 0.8571428571428571,
+   "n_blocks": 10,
+   "chars": 2660,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The agreement establishes a \"Quarterly Volume Commitment\" and a \"Monthly Commitment\" for shippers.",
+      "supported": true
+     },
+     {
+      "claim": "The agreement provides mechanisms for shippers to increase their volume commitments, such as through \"Additional Volume Commitments\" or \"Pre-Service Increase Requests.\"",
+      "supported": true
+     },
+     {
+      "claim": "The agreement specifies that if Shipper deliveries exceed the Quarterly Volume Commitment, the Shipper may apply Prepaid Transportation Credits.",
+      "supported": true
+     },
+     {
+      "claim": "The agreement defines a \"Deficiency Volume\" if deliveries are less than the Quarterly Volume Commitment.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer correctly identifies that the agreement involves volume commitments and related terms, but misses the specific contractual restriction mentioned in the gold excerpt regarding the 90% cap on expansion capacity available for volume commitments."
+   }
+  },
+  {
+   "id": "q0297",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "What license rights are granted under the Scansource distributor agreement (no. 1)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Distributor's use of Software is governed by the terms in Exhibit C (End User License Agreement), where references to \"Customer\" or \"You\" refer to the Distributor. Additionally, Distributor is licensed to distribute Software only on Products covered under services, subject to the terms of the Agreement and the Software license granted with the original acquisition. Software may also be licensed under additional or different policies and terms made available to the Distributor.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2623,
+   "retrieval_hit": false,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Distributor's use of Software is governed by the terms in Exhibit C (End User License Agreement)",
+      "supported": true
+     },
+     {
+      "claim": "references to 'Customer' or 'You' in Exhibit C refer to the Distributor",
+      "supported": true
+     },
+     {
+      "claim": "Distributor is licensed to distribute Software only on Products covered under services",
+      "supported": true
+     },
+     {
+      "claim": "distribution is subject to the terms of the Agreement and the Software license granted with the original acquisition",
+      "supported": true
+     },
+     {
+      "claim": "Software may also be licensed under additional or different policies and terms made available to the Distributor",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer accurately describes the software licensing provisions mentioned in the excerpts, but misses the main product and trademark distribution rights specified in the gold text."
+   }
+  },
+  {
+   "id": "q0298",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "What license rights are granted under the Verticalnetinc maintenance and support agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The license rights for Converge-Requested Enhancements are governed by the Subscription License Agreement and, if relevant, the applicable Final SOW. The license rights for Maintenance Updates are governed by the Subscription License Agreement. Regarding Maintenance Updates, Vert has no obligation to grant Converge a license to use the Source Code form unless otherwise set forth in the Subscription License Agreement. For third-party technology required for Converge-Requested Enhancements, Converge is responsible for securing license rights unless the parties agree otherwise in writing.",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2844,
+   "retrieval_hit": false,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The license rights for Converge-Requested Enhancements are governed by the Subscription License Agreement and, if relevant, the applicable Final SOW.",
+      "supported": true
+     },
+     {
+      "claim": "The license rights for Maintenance Updates are governed by the Subscription License Agreement.",
+      "supported": true
+     },
+     {
+      "claim": "Regarding Maintenance Updates, Vert has no obligation to grant Converge a license to use the Source Code form unless otherwise set forth in the Subscription License Agreement.",
+      "supported": true
+     },
+     {
+      "claim": "For third-party technology required for Converge-Requested Enhancements, Converge is responsible for securing license rights unless the parties agree otherwise in writing.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "incorrect",
+    "reason": "The answer discusses license rights granted to Converge, whereas the gold standard covers a license grant from Converge to Vert."
+   }
+  },
+  {
+   "id": "q0300",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "What license rights are granted under the Atn International maintenance agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the Maintenance Agreement, AT&T grants Vendor a limited, nonexclusive, non-transferable license under any rights owned by AT&T, which automatically terminates upon the termination or expiration of the Agreement. Otherwise, no license, express or implied, is granted to Vendor for any patent, trademark, copyright, trade secret, or other intellectual property owned by AT&T or its Affiliates, except as provided in Section 3.29.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2738,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Under the Maintenance Agreement, AT&T grants Vendor a limited, nonexclusive, non-transferable license under any rights owned by AT&T, which automatically terminates upon the termination or expiration of the Agreement.",
+      "supported": true
+     },
+     {
+      "claim": "Otherwise, no license, express or implied, is granted to Vendor for any patent, trademark, copyright, trade secret, or other intellectual property owned by AT&T or its Affiliates, except as provided in Section 3.29.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer correctly identifies the license granted by AT&T to Vendor and the general reservation of rights against Vendor, but omits the broad license granted by Vendor to AT&T which is the primary subject of the GOLD text."
+   }
+  },
+  {
+   "id": "q0301",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "What license rights are granted under the Innerscope Hearing Technologies distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Erchonia grants the Distributor an exclusive, non-transferable right and license to promote, distribute, and sell the Products identified in Exhibit A. This right is limited to the customers specified in Exhibit B, the Territory specified in Exhibit B, and is subject to the terms of the agreement. The Distributor is restricted to selling the Products only to licensed health care professionals who meet the requirements in Exhibit B.",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2987,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Erchonia grants the Distributor an exclusive, non-transferable right and license to promote, distribute, and sell the Products identified in Exhibit A.",
+      "supported": true
+     },
+     {
+      "claim": "This right is limited to the customers specified in Exhibit B, the Territory specified in Exhibit B, and is subject to the terms of the agreement.",
+      "supported": true
+     },
+     {
+      "claim": "The Distributor is restricted to selling the Products only to licensed health care professionals who meet the requirements in Exhibit B.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer covers the main distribution grant and customer limitations correctly based on the excerpts, but it omits the trademark license grant found in the GOLD standard text."
+   }
+  },
+  {
+   "id": "q0302",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "What license rights are granted under the Gpaq Acquisition service agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The provided excerpts do not define the specific scope of the license rights granted under the agreement, but they do note that the agreement itself does not constitute a lease or license of any part of the Village. Additionally, the agreement states that Constellation has no right to use the Marks of the HOF Entities, the Village, or Johnson Controls, Inc., and that each party reserves all right, title, and interest in its own Marks and associated merchandising rights, subject to the license granted under the agreement.",
+   "citations_valid": 0.5,
+   "n_blocks": 13,
+   "chars": 2969,
+   "retrieval_hit": false,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The provided excerpts do not define the specific scope of the license rights granted under the agreement",
+      "supported": true
+     },
+     {
+      "claim": "the agreement itself does not constitute a lease or license of any part of the Village",
+      "supported": true
+     },
+     {
+      "claim": "Constellation has no right to use the Marks of the HOF Entities, the Village, or Johnson Controls, Inc.",
+      "supported": true
+     },
+     {
+      "claim": "each party reserves all right, title, and interest in its own Marks and associated merchandising rights, subject to the license granted under the agreement",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "incorrect",
+    "reason": "The answer claims the excerpts do not define the specific scope of the license rights, whereas the GOLD text clearly details the specific license grants for both parties."
+   }
+  }
+ ]
+}

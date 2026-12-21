@@ -1,0 +1,146 @@
+[
+ {
+  "split": "test",
+  "rewrite": "none",
+  "budget": 3000,
+  "n": 119,
+  "hit": 0.723,
+  "coverage": 0.535,
+  "avg_chars": 2859
+ },
+ {
+  "split": "test",
+  "rewrite": "none",
+  "budget": 4500,
+  "n": 119,
+  "hit": 0.782,
+  "coverage": 0.6,
+  "avg_chars": 4353
+ },
+ {
+  "split": "test",
+  "rewrite": "none",
+  "budget": 6000,
+  "n": 119,
+  "hit": 0.84,
+  "coverage": 0.658,
+  "avg_chars": 5859
+ },
+ {
+  "split": "test",
+  "rewrite": "none",
+  "budget": 8000,
+  "n": 119,
+  "hit": 0.849,
+  "coverage": 0.683,
+  "avg_chars": 7811
+ },
+ {
+  "split": "test",
+  "rewrite": "append",
+  "budget": 3000,
+  "n": 119,
+  "hit": 0.824,
+  "coverage": 0.627,
+  "avg_chars": 2851
+ },
+ {
+  "split": "test",
+  "rewrite": "append",
+  "budget": 4500,
+  "n": 119,
+  "hit": 0.874,
+  "coverage": 0.685,
+  "avg_chars": 4340
+ },
+ {
+  "split": "test",
+  "rewrite": "append",
+  "budget": 6000,
+  "n": 119,
+  "hit": 0.933,
+  "coverage": 0.764,
+  "avg_chars": 5821
+ },
+ {
+  "split": "test",
+  "rewrite": "append",
+  "budget": 8000,
+  "n": 119,
+  "hit": 0.95,
+  "coverage": 0.807,
+  "avg_chars": 7799
+ },
+ {
+  "split": "test",
+  "rewrite": "desc_only",
+  "budget": 3000,
+  "n": 119,
+  "hit": 0.832,
+  "coverage": 0.629,
+  "avg_chars": 2832
+ },
+ {
+  "split": "test",
+  "rewrite": "desc_only",
+  "budget": 4500,
+  "n": 119,
+  "hit": 0.908,
+  "coverage": 0.733,
+  "avg_chars": 4326
+ },
+ {
+  "split": "test",
+  "rewrite": "desc_only",
+  "budget": 6000,
+  "n": 119,
+  "hit": 0.924,
+  "coverage": 0.774,
+  "avg_chars": 5847
+ },
+ {
+  "split": "test",
+  "rewrite": "desc_only",
+  "budget": 8000,
+  "n": 119,
+  "hit": 0.933,
+  "coverage": 0.808,
+  "avg_chars": 7805
+ },
+ {
+  "split": "test",
+  "rewrite": "append+oracle_type",
+  "budget": 3000,
+  "n": 119,
+  "hit": 0.832,
+  "coverage": 0.633,
+  "avg_chars": 2855
+ },
+ {
+  "split": "test",
+  "rewrite": "append+oracle_type",
+  "budget": 4500,
+  "n": 119,
+  "hit": 0.882,
+  "coverage": 0.684,
+  "avg_chars": 4339
+ },
+ {
+  "split": "test",
+  "rewrite": "append+oracle_type",
+  "budget": 6000,
+  "n": 119,
+  "hit": 0.941,
+  "coverage": 0.768,
+  "avg_chars": 5823
+ },
+ {
+  "split": "test",
+  "rewrite": "append+oracle_type",
+  "budget": 8000,
+  "n": 119,
+  "hit": 0.958,
+  "coverage": 0.811,
+  "avg_chars": 7803
+ }
+]

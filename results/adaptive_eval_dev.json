@@ -1,0 +1,119 @@
+[
+ {
+  "split": "dev",
+  "config": "fixed 3000",
+  "n": 60,
+  "hit": 0.8,
+  "coverage": 0.672,
+  "avg_chars": 2849,
+  "p90_chars": 2952
+ },
+ {
+  "split": "dev",
+  "config": "fixed 4500",
+  "n": 60,
+  "hit": 0.817,
+  "coverage": 0.719,
+  "avg_chars": 4331,
+  "p90_chars": 4439
+ },
+ {
+  "split": "dev",
+  "config": "fixed 6000",
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.751,
+  "avg_chars": 5841,
+  "p90_chars": 5969
+ },
+ {
+  "split": "dev",
+  "config": "neighbours base3000 cap6000 top3",
+  "n": 60,
+  "hit": 0.817,
+  "coverage": 0.737,
+  "avg_chars": 4043,
+  "p90_chars": 4813
+ },
+ {
+  "split": "dev",
+  "config": "neighbours base3000 cap5000 top2",
+  "n": 60,
+  "hit": 0.8,
+  "coverage": 0.704,
+  "avg_chars": 3606,
+  "p90_chars": 4178
+ },
+ {
+  "split": "dev",
+  "config": "neighbours base4000 cap7000 top3",
+  "n": 60,
+  "hit": 0.817,
+  "coverage": 0.752,
+  "avg_chars": 4961,
+  "p90_chars": 5656
+ },
+ {
+  "split": "dev",
+  "config": "category tiers 3000/5000/7500",
+  "n": 60,
+  "hit": 0.8,
+  "coverage": 0.722,
+  "avg_chars": 4934,
+  "p90_chars": 7409
+ },
+ {
+  "split": "dev",
+  "config": "category tiers + neighbours(top2)",
+  "n": 60,
+  "hit": 0.8,
+  "coverage": 0.74,
+  "avg_chars": 5583,
+  "p90_chars": 8291
+ },
+ {
+  "split": "dev",
+  "config": "ratio .5 floor2000 cap6000",
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.751,
+  "avg_chars": 5841,
+  "p90_chars": 5969
+ },
+ {
+  "split": "dev",
+  "config": "ratio .6 floor3000 cap6000",
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.751,
+  "avg_chars": 5742,
+  "p90_chars": 5966
+ },
+ {
+  "split": "dev",
+  "config": "ratio .4 floor3000 cap7000",
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.755,
+  "avg_chars": 6847,
+  "p90_chars": 6966
+ },
+ {
+  "split": "dev",
+  "config": "combo .6 floor2500 cap6000 top2",
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.754,
+  "avg_chars": 5822,
+  "p90_chars": 5983
+ },
+ {
+  "split": "dev",
+  "config": "combo .5 floor3000 cap7000 top3",
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.755,
+  "avg_chars": 6891,
+  "p90_chars": 6985
+ }
+]

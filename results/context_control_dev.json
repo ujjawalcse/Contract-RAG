@@ -1,0 +1,35 @@
+[
+ {
+  "split": "dev",
+  "chunks": "header:shuffled-meta",
+  "mode": "bm25",
+  "scope": "oracle_contract",
+  "hit@B": 0.367,
+  "P@B": 0.121,
+  "cov@B": 0.262,
+  "MRR@10": 0.297,
+  "chars@B": 2675
+ },
+ {
+  "split": "dev",
+  "chunks": "header:shuffled-meta",
+  "mode": "dense",
+  "scope": "oracle_contract",
+  "hit@B": 0.333,
+  "P@B": 0.107,
+  "cov@B": 0.228,
+  "MRR@10": 0.29,
+  "chars@B": 2647
+ },
+ {
+  "split": "dev",
+  "chunks": "header:shuffled-meta",
+  "mode": "hybrid",
+  "scope": "oracle_contract",
+  "hit@B": 0.367,
+  "P@B": 0.124,
+  "cov@B": 0.266,
+  "MRR@10": 0.302,
+  "chars@B": 2669
+ }
+]

@@ -1,0 +1,833 @@
+{
+ "args": {
+  "split": "dev",
+  "limit": 20,
+  "size": 400,
+  "overlap": 0,
+  "budget": 3000,
+  "gen_model": "gemini-3.1-flash-lite",
+  "judge_model": "gemini-3.5-flash-lite",
+  "workers": 6,
+  "stub": false,
+  "prompt": "generation_v0",
+  "tag": ""
+ },
+ "summary": {
+  "answerable_n": 20,
+  "unanswerable_n": 19,
+  "answerable_answered": 12,
+  "answerable_false_abstain": 8,
+  "answerable_invalid": 0,
+  "correct": 10,
+  "partial": 2,
+  "incorrect": 0,
+  "unanswerable_abstained": 13,
+  "unanswerable_answered": 6,
+  "unanswerable_answered_supported": 6,
+  "unanswerable_answered_unsupported": 0,
+  "answerable_answers_unsupported": 0,
+  "faithfulness_mean": 1.0,
+  "faithful_answers_all_claims": "18/18 = 100.0%",
+  "citation_validity_mean": 1.0,
+  "usage": {
+   "calls": 0,
+   "cached": 57,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "retries": 0
+  },
+  "errors": 0
+ },
+ "records": [
+  {
+   "id": "q0000",
+   "type": "scoped_answerable",
+   "category": "Governing Law",
+   "question": "Which law governs the Electrameccanica Vehicles manufacturing agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not specify the governing law for the agreement; while section 10.4 is titled \"Arbitration and Governing Law,\" the text cuts off before identifying the specific jurisdiction.",
+   "citations_valid": 1.0,
+   "n_blocks": 11,
+   "chars": 2885,
+   "retrieval_hit": false
+  },
+  {
+   "id": "q0001",
+   "type": "scoped_answerable",
+   "category": "Governing Law",
+   "question": "Which law governs the Magenta Therapeutics master development and manufacturing agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding the governing law of the Master Development and Manufacturing Agreement.",
+   "citations_valid": null,
+   "n_blocks": 10,
+   "chars": 2736,
+   "retrieval_hit": false
+  },
+  {
+   "id": "q0002",
+   "type": "scoped_answerable",
+   "category": "Governing Law",
+   "question": "Which law governs the Intersectent supply agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Intersectent supply agreement is governed by and construed in accordance with the laws of the State of New York, United States.",
+   "citations_valid": 1.0,
+   "n_blocks": 11,
+   "chars": 2877,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The Intersectent supply agreement is governed by and construed in accordance with the laws of the State of New York, United States.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately states the governing law as provided in the agreement excerpt and matches the gold standard."
+   }
+  },
+  {
+   "id": "q0004",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "Can either party assign the Hemispherx sales, marketing, distribution, and supply agreement to a third party without consent?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Generally, neither party may assign the agreement without express prior written approval. However, either party may assign the agreement without consent to a successor by merger or sale of substantially all of its business or assets to which the agreement pertains.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2931,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Generally, neither party may assign the agreement without express prior written approval.",
+      "supported": true
+     },
+     {
+      "claim": "However, either party may assign the agreement without consent to a successor by merger or sale of substantially all of its business or assets to which the agreement pertains.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately reflects the general restriction on assignment and the specific exception for a successor by merger or sale as stated in the excerpts and gold text."
+   }
+  },
+  {
+   "id": "q0005",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "Can either party assign the Verizon Abs service agreement to a third party without consent?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "No, the Depositor or the Servicer may not assign the agreement without the consent of the Owner Trustee, the Indenture Trustee, the Certificateholders, and the Noteholders of at least 66-2/3% of the Note Balance of the Controlling Class, except as stated in Sections 5.3, 7.4, and 7.6.",
+   "citations_valid": 1.0,
+   "n_blocks": 9,
+   "chars": 2839,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "No, the Depositor or the Servicer may not assign the agreement without the consent of the Owner Trustee, the Indenture Trustee, the Certificateholders, and the Noteholders of at least 66-2/3% of the Note Balance of the Controlling Class, except as stated in Sections 5.3, 7.4, and 7.6.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately reflects the rule stated in the contract excerpts and matches the gold standard text."
+   }
+  },
+  {
+   "id": "q0006",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "Can either party assign the Magenta Therapeutics master development and manufacturing agreement to a third party without consent?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Generally, Bachem cannot assign the agreement without Magenta's prior written consent. However, either party may assign the agreement without consent in connection with a sale of assets related to the agreement, a change in control, or the sale or transfer of substantially all of their outstanding stock.",
+   "citations_valid": 1.0,
+   "n_blocks": 9,
+   "chars": 2885,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Generally, Bachem cannot assign the agreement without Magenta's prior written consent.",
+      "supported": true
+     },
+     {
+      "claim": "Either party may assign the agreement without consent in connection with a sale of assets related to the agreement, a change in control, or the sale or transfer of substantially all of their outstanding stock.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately reflects the contract terms regarding assignment restrictions and the exceptions for asset sales, changes in control, and stock transfers."
+   }
+  },
+  {
+   "id": "q0009",
+   "type": "scoped_answerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap on liability under the Intersectent supply agreement, and what is it?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding a specific monetary cap on liability under the Intersectent supply agreement.",
+   "citations_valid": null,
+   "n_blocks": 12,
+   "chars": 2973,
+   "retrieval_hit": true
+  },
+  {
+   "id": "q0010",
+   "type": "scoped_answerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap on liability under the Zogenix distributor agreement, and what is it?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain a specific monetary cap on liability, though they do exclude the recovery of special, incidental, consequential, or punitive damages, subject to certain exceptions.",
+   "citations_valid": 1.0,
+   "n_blocks": 11,
+   "chars": 2965,
+   "retrieval_hit": true
+  },
+  {
+   "id": "q0011",
+   "type": "scoped_answerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap on liability under the Deltathree co-branding agreement / service agreement, and what is it?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes, liability is capped for both parties. Deltathree's liability is limited to PrimeCall's direct damages, and PrimeCall's liability is limited to Deltathree's direct damages.",
+   "citations_valid": 1.0,
+   "n_blocks": 11,
+   "chars": 2832,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Liability is capped for both parties.",
+      "supported": true
+     },
+     {
+      "claim": "Deltathree's liability is limited to PrimeCall's direct damages.",
+      "supported": true
+     },
+     {
+      "claim": "PrimeCall's liability is limited to Deltathree's direct damages.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately captures the liability caps for both parties as stated in the excerpts and matched by the GOLD clauses."
+   }
+  },
+  {
+   "id": "q0014",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "What audit or inspection rights are provided in the Vapotherm manufacturing and supply agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding audit or inspection rights for either party under the Manufacturing and Supply Agreement.",
+   "citations_valid": null,
+   "n_blocks": 10,
+   "chars": 2903,
+   "retrieval_hit": false
+  },
+  {
+   "id": "q0015",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "What audit or inspection rights are provided in the Paratek Pharmaceuticals outsourcing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Supplier must allow monitoring of the Facilities as set forth in Section 3.6 and inspections or audits as provided for in the Quality Agreement. Additionally, the Supplier must make all relevant records and reports available to the Customer, who has the right to copy all Product-related records and reports.",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2914,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The Supplier must allow monitoring of the Facilities as set forth in Section 3.6.",
+      "supported": true
+     },
+     {
+      "claim": "The Supplier must allow inspections or audits as provided for in the Quality Agreement.",
+      "supported": true
+     },
+     {
+      "claim": "The Supplier must make all relevant records and reports available to the Customer.",
+      "supported": true
+     },
+     {
+      "claim": "The Customer has the right to copy all Product-related records and reports.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer correctly identifies the audit and inspection provisions governed by the Quality Agreement and facility monitoring, but omits the Customer's observation rights regarding the Manufacturing Process detailed in the gold text."
+   }
+  },
+  {
+   "id": "q0016",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "What audit or inspection rights are provided in the Etelos distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Tripath may audit the Distributor's records related to product sales and inventories, including claims for price protection, stock rotation, returns, and credit requests, at Tripath's cost. Additionally, Tripath has the option to conduct on-site inspections of inventory that is being returned.",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2750,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Tripath may audit the Distributor's records related to product sales and inventories, including claims for price protection, stock rotation, returns, and credit requests, at Tripath's cost.",
+      "supported": true
+     },
+     {
+      "claim": "Tripath has the option to conduct on-site inspections of inventory that is being returned.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately captures both the audit rights regarding sales and inventory records and the on-site inspection option for returned inventory as detailed in the excerpts."
+   }
+  },
+  {
+   "id": "q0019",
+   "type": "scoped_answerable",
+   "category": "Renewal Term",
+   "question": "What is the renewal term of the Azul maintenance agreement (no. 1)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement provides for annual renewals of the term.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2858,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The agreement provides for annual renewals of the term.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer correctly identifies that renewals are annual, which is supported by clause reference (ii) in the context excerpts."
+   }
+  },
+  {
+   "id": "q0020",
+   "type": "scoped_answerable",
+   "category": "Renewal Term",
+   "question": "What is the renewal term of the Water Now distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement automatically renews for additional, successive five (5) year periods following the expiration of the Initial Term.",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2803,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The agreement automatically renews for additional, successive five (5) year periods following the expiration of the Initial Term.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately reflects the renewal term provisions stated in excerpt [2] and matches the GOLD clause."
+   }
+  },
+  {
+   "id": "q0021",
+   "type": "scoped_answerable",
+   "category": "Renewal Term",
+   "question": "What is the renewal term of the Electrameccanica Vehicles manufacturing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement automatically renews for additional one-year terms.",
+   "citations_valid": 1.0,
+   "n_blocks": 11,
+   "chars": 2789,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The agreement automatically renews for additional one-year terms.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately captures the renewal term stated in the agreement excerpts."
+   }
+  },
+  {
+   "id": "q0024",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate the Magenta Therapeutics master development and manufacturing agreement without cause?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding whether a party can terminate the agreement without cause.",
+   "citations_valid": null,
+   "n_blocks": 9,
+   "chars": 2746,
+   "retrieval_hit": false
+  },
+  {
+   "id": "q0025",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate the Paratek Pharmaceuticals outsourcing agreement without cause?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding a party's right to terminate the entire agreement without cause.",
+   "citations_valid": null,
+   "n_blocks": 11,
+   "chars": 2789,
+   "retrieval_hit": true
+  },
+  {
+   "id": "q0026",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate the Azul maintenance agreement (no. 1) without cause?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding a party's right to terminate the agreement without cause; termination is specifically linked to \"Termination events\" such as insolvency or excusable delays.",
+   "citations_valid": 1.0,
+   "n_blocks": 9,
+   "chars": 2873,
+   "retrieval_hit": false
+  },
+  {
+   "id": "q0029",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "What insurance must be maintained under the Antares Pharma manufacturing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Each party must maintain commercial general liability insurance, including product liability insurance, with limits of at least $[***] per occurrence and $[***] in the annual aggregate. This insurance must be maintained throughout the term of the agreement and for a period of [***] thereafter.",
+   "citations_valid": 1.0,
+   "n_blocks": 11,
+   "chars": 2982,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Each party must maintain commercial general liability insurance, including product liability insurance, with limits of at least $[***] per occurrence and $[***] in the annual aggregate.",
+      "supported": true
+     },
+     {
+      "claim": "This insurance must be maintained throughout the term of the agreement and for a period of [***] thereafter.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "correct",
+    "reason": "The answer accurately captures the core insurance requirements and policy limits specified in the contract excerpts."
+   }
+  },
+  {
+   "id": "q0030",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "What insurance must be maintained under the Bellringbrands master supply agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Supplier must maintain Comprehensive General Liability (CGL) Insurance with an A.M. Best rating of \"A\" or better, with limits of not less than [***] per occurrence and [***] in the aggregate. Additionally, the Supplier must maintain all insurance required by law or regulation in all countries where the agreement is performed.",
+   "citations_valid": 1.0,
+   "n_blocks": 9,
+   "chars": 2776,
+   "retrieval_hit": true,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The Supplier must maintain Comprehensive General Liability (CGL) Insurance with an A.M. Best rating of \"A\" or better, with limits of not less than [***] per occurrence and [***] in the aggregate.",
+      "supported": true
+     },
+     {
+      "claim": "Additionally, the Supplier must maintain all insurance required by law or regulation in all countries where the agreement is performed.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": "partial",
+    "reason": "The answer correctly identifies CGL insurance and legal requirements, but omits several other required insurance policies such as Product-Liability, Umbrella/Excess Liability, Workers' Compensation, and Auto Liability."
+   }
+  },
+  {
+   "id": "q0007",
+   "type": "scoped_unanswerable",
+   "category": "Anti-Assignment",
+   "question": "Can either party assign the Loha Companyltd supply agreement to a third party without consent?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided contract excerpts do not contain information regarding the assignment of the agreement to a third party.",
+   "citations_valid": null,
+   "n_blocks": 12,
+   "chars": 2918
+  },
+  {
+   "id": "q0012",
+   "type": "scoped_unanswerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap on liability under the Loha Companyltd supply agreement, and what is it?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding a cap on liability under the Loha Companyltd supply agreement.",
+   "citations_valid": null,
+   "n_blocks": 12,
+   "chars": 2836
+  },
+  {
+   "id": "q0017",
+   "type": "scoped_unanswerable",
+   "category": "Audit Rights",
+   "question": "What audit or inspection rights are provided in the Paxmedica master service agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement requires both parties to notify each other of any governmental regulatory inspections related to projects covered in the Addenda. Additionally, the Client has the right to be present at such inspections and holds primary responsibility for preparing any required responses related to the project.",
+   "citations_valid": 1.0,
+   "n_blocks": 11,
+   "chars": 2688,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The agreement requires both parties to notify each other of any governmental regulatory inspections related to projects covered in the Addenda.",
+      "supported": true
+     },
+     {
+      "claim": "The Client has the right to be present at such inspections.",
+      "supported": true
+     },
+     {
+      "claim": "The Client holds primary responsibility for preparing any required responses related to the project.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": null,
+    "reason": "The GOLD standard text is 'none', meaning no audit or inspection rights are formally provided, but the answer accurately reflects the notification and participation rights regarding governmental regulatory inspections mentioned in the text."
+   }
+  },
+  {
+   "id": "q0022",
+   "type": "scoped_unanswerable",
+   "category": "Renewal Term",
+   "question": "What is the renewal term of the Her Imports maintenance agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding the renewal term of the Her Imports maintenance agreement.",
+   "citations_valid": null,
+   "n_blocks": 10,
+   "chars": 2651
+  },
+  {
+   "id": "q0027",
+   "type": "scoped_unanswerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate the Agape Atp supply agreement without cause?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes, either party may terminate the agreement for any reason other than a breach by providing six months' notice.",
+   "citations_valid": 1.0,
+   "n_blocks": 9,
+   "chars": 2786,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Yes, either party may terminate the agreement for any reason other than a breach by providing six months' notice.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": null,
+    "reason": "The GOLD annotation is 'none', making the verdict null as per the instruction."
+   }
+  },
+  {
+   "id": "q0032",
+   "type": "scoped_unanswerable",
+   "category": "Insurance",
+   "question": "What insurance must be maintained under the Paxmedica master service agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding insurance requirements that must be maintained under the Paxmedica master service agreement.",
+   "citations_valid": null,
+   "n_blocks": 11,
+   "chars": 2714
+  },
+  {
+   "id": "q0037",
+   "type": "scoped_unanswerable",
+   "category": "Minimum Commitment",
+   "question": "What minimum purchase or volume commitment applies under the Uaghinc maintenance agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The maintenance agreement does not specify a minimum purchase or volume commitment; instead, the Provider performs maintenance for a fixed rate regardless of the number of service requests made by the Company.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2829,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "The maintenance agreement does not specify a minimum purchase or volume commitment.",
+      "supported": true
+     },
+     {
+      "claim": "The Provider performs maintenance for a fixed rate regardless of the number of service requests made by the Company.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": null,
+    "reason": "Since the GOLD standard is none, the verdict is null, and the answer correctly identifies that no minimum purchase or volume commitment is specified while accurately reflecting the fixed rate provision."
+   }
+  },
+  {
+   "id": "q0042",
+   "type": "scoped_unanswerable",
+   "category": "Post-Termination Services",
+   "question": "What must the parties do after the Magenta Therapeutics master development and manufacturing agreement ends (transition or wind-down duties)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Upon termination, Bachem must take all reasonable steps to wind down work that cannot be stopped, and Magenta must pay for those services. Additionally, at Magenta's request and expense, Bachem agrees to reasonably assist in identifying third-party manufacturers for the Product.",
+   "citations_valid": 1.0,
+   "n_blocks": 8,
+   "chars": 2717,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Upon termination, Bachem must take all reasonable steps to wind down work that cannot be stopped",
+      "supported": true
+     },
+     {
+      "claim": "Magenta must pay for those services",
+      "supported": true
+     },
+     {
+      "claim": "At Magenta's request and expense, Bachem agrees to reasonably assist in identifying third-party manufacturers for the Product",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": null,
+    "reason": "The GOLD answer is none, but the extracted answer is supported by the text excerpts."
+   }
+  },
+  {
+   "id": "q0047",
+   "type": "scoped_unanswerable",
+   "category": "Warranty Duration",
+   "question": "How long do the warranties last under the Deltathree co-branding agreement / service agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided contract excerpts do not specify a duration for warranties; in fact, the agreement explicitly states that Deltathree makes no representations or warranties concerning the services provided.",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2830
+  },
+  {
+   "id": "q0052",
+   "type": "scoped_unanswerable",
+   "category": "Notice Period To Terminate Renewal",
+   "question": "How much notice is needed to stop the Intersectent supply agreement from renewing?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding the notice period required to prevent the automatic renewal of the Intersectent supply agreement.",
+   "citations_valid": null,
+   "n_blocks": 9,
+   "chars": 2751
+  },
+  {
+   "id": "q0057",
+   "type": "scoped_unanswerable",
+   "category": "Exclusivity",
+   "question": "Does the Spienergyco operations and maintenance agreement impose any exclusivity obligations?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain any information regarding exclusivity obligations imposed on the parties under the agreement.",
+   "citations_valid": null,
+   "n_blocks": 11,
+   "chars": 2829
+  },
+  {
+   "id": "q0062",
+   "type": "scoped_unanswerable",
+   "category": "Change Of Control",
+   "question": "What happens under the Bellringbrands master supply agreement if a party undergoes a change of control?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding the consequences of a change of control for either party.",
+   "citations_valid": null,
+   "n_blocks": 10,
+   "chars": 2649
+  },
+  {
+   "id": "q0067",
+   "type": "scoped_unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Are there liabilities under the Etelos distributor agreement that are not subject to any cap?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding liability caps or exceptions to such caps.",
+   "citations_valid": null,
+   "n_blocks": 10,
+   "chars": 2867
+  },
+  {
+   "id": "q0072",
+   "type": "scoped_unanswerable",
+   "category": "Non-Compete",
+   "question": "Does the Kubient master services agreement (Part1) restrict a party from competing?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "No, the agreement does not restrict competition. It explicitly states that nothing in the agreement is intended to create an exclusive arrangement and that the Customer is not restricted from offering inventory via other agents or selling to third parties.",
+   "citations_valid": 1.0,
+   "n_blocks": 10,
+   "chars": 2790,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "No, the agreement does not restrict competition.",
+      "supported": true
+     },
+     {
+      "claim": "It explicitly states that nothing in the agreement is intended to create an exclusive arrangement",
+      "supported": true
+     },
+     {
+      "claim": "and that the Customer is not restricted from offering inventory via other agents or selling to third parties.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": null,
+    "reason": "The GOLD answer is none, so the verdict is null, and the answer is fully supported by the text."
+   }
+  },
+  {
+   "id": "q0077",
+   "type": "scoped_unanswerable",
+   "category": "Ip Ownership Assignment",
+   "question": "Who owns the intellectual property developed under the Bellring Brands manufacturing agreement (no. 1)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Products subject to the agreement and their current and subsequently modified formulas are the sole property of Premier, unless otherwise agreed in writing by both parties.",
+   "citations_valid": 1.0,
+   "n_blocks": 12,
+   "chars": 2885,
+   "faith": {
+    "score": 1.0,
+    "claims": [
+     {
+      "claim": "Products subject to the agreement and their current and subsequently modified formulas are the sole property of Premier, unless otherwise agreed in writing by both parties.",
+      "supported": true
+     }
+    ]
+   },
+   "correct": {
+    "verdict": null,
+    "reason": "The GOLD annotation is 'none', so the verdict is set to null as per instructions."
+   }
+  },
+  {
+   "id": "q0082",
+   "type": "scoped_unanswerable",
+   "category": "Revenue/Profit Sharing",
+   "question": "How are revenues or profits shared under the Bloom Energy maintenance agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding the sharing of revenues or profits between the parties under the maintenance agreement.",
+   "citations_valid": null,
+   "n_blocks": 13,
+   "chars": 2778
+  },
+  {
+   "id": "q0087",
+   "type": "scoped_unanswerable",
+   "category": "Liquidated Damages",
+   "question": "Does the Uaghinc maintenance agreement specify liquidated damages?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain any mention of liquidated damages.",
+   "citations_valid": null,
+   "n_blocks": 10,
+   "chars": 2964
+  },
+  {
+   "id": "q0091",
+   "type": "scoped_unanswerable",
+   "category": "Volume Restriction",
+   "question": "Are there volume restrictions in the Hemispherx sales, marketing, distribution, and supply agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding volume restrictions for the Hemispherx sales, marketing, distribution, and supply agreement.",
+   "citations_valid": null,
+   "n_blocks": 13,
+   "chars": 2901
+  },
+  {
+   "id": "q0095",
+   "type": "scoped_unanswerable",
+   "category": "License Grant",
+   "question": "What license rights are granted under the Her Imports maintenance agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding the specific license rights granted under the Her Imports maintenance agreement.",
+   "citations_valid": null,
+   "n_blocks": 10,
+   "chars": 2749
+  }
+ ]
+}

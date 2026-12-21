@@ -1,0 +1,57 @@
+[
+ {
+  "split": "dev",
+  "config": "hybrid RRF (current)",
+  "n": 60,
+  "mrr": 0.598,
+  "r@3": 0.65,
+  "r@10": 0.8,
+  "hit@3000": 0.8,
+  "hit@4500": 0.817,
+  "hit@6000": 0.833
+ },
+ {
+  "split": "dev",
+  "config": "rerank top20 (query=question)",
+  "n": 60,
+  "mrr": 0.664,
+  "r@3": 0.75,
+  "r@10": 0.833,
+  "hit@3000": 0.833,
+  "hit@4500": 0.833,
+  "hit@6000": 0.833
+ },
+ {
+  "split": "dev",
+  "config": "rerank top40 (query=question)",
+  "n": 60,
+  "mrr": 0.66,
+  "r@3": 0.75,
+  "r@10": 0.833,
+  "hit@3000": 0.833,
+  "hit@4500": 0.833,
+  "hit@6000": 0.833
+ },
+ {
+  "split": "dev",
+  "config": "rerank top40 (query=rewritten)",
+  "n": 60,
+  "mrr": 0.673,
+  "r@3": 0.733,
+  "r@10": 0.833,
+  "hit@3000": 0.833,
+  "hit@4500": 0.833,
+  "hit@6000": 0.833
+ },
+ {
+  "split": "dev",
+  "config": "rerank top80 (query=question)",
+  "n": 60,
+  "mrr": 0.67,
+  "r@3": 0.767,
+  "r@10": 0.9,
+  "hit@3000": 0.9,
+  "hit@4500": 0.9,
+  "hit@6000": 0.9
+ }
+]

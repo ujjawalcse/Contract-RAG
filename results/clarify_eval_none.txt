@@ -1,0 +1,23 @@
+ranker=none  questions=318
+
+Decision accuracy by question type (did it ask/answer/go wide as expected?)
+  scoped_answerable      100.0% (n=179)
+  ambiguous_company      100.0% (n=54)
+  scoped_unanswerable    100.0% (n=59)
+  corpus_wide            100.0% (n=16)
+  ambiguous_contract     100.0% (n=10)
+
+Clarify precision 64/64 = 100.0%   recall 64/64 = 100.0%
+Needless clarifications on scoped questions: 0 | portfolio questions wrongly clarified: 0
+Scoped questions resolved to the right contract: 100.0% (n=238)
+Same-company ambiguity: all sibling agreements offered 100.0% (n=10), mean sibling recall 100.0%
+Unscoped question, intended contract among the 5 listed options: 9.3% (n=54) vs random-list chance 3.5%
+Follow-up reply naming the company leads to the intended contract: 100.0% (n=54)
+Agreement-type facet shrinks the candidate pool to 18% of the corpus on average
+
+Confusion (expected -> predicted): {('resolved', 'resolved'): 238, ('clarify', 'clarify'): 64, ('corpus_wide', 'corpus_wide'): 16}
+
+Example clarification for: Which law governs the agreement?
+   Your question doesn't say which contract it is about, and 142 contracts are in scope. Which company (or agreement) do you mean? Most likely matches: LIMEENERGYCO · Distributor Agreement · 1999; WHITESMOKE, INC · Promotion And Distribution Agreement · 2011; Loha Companyltd · Supply Agreement · 2019; Reynolds Consumer Products Inc · Supply Agreement · 2019; Integrity Funds · Service Agreement · 2020. You can also narrow by agreement type: maintenance (33), distribution (30), service (28), supply (22), outsourcing (18), manufacturing (11).
+Example clarification for: Which law governs the Azul maintenance agreement?
+   Azul has 2 matching agreements. Which of these agreements do you mean? ['Azul Sa · Maintenance Agreement · no. 2 · 2017', 'Azul Sa · Maintenance Agreement · no. 1 · 2017']

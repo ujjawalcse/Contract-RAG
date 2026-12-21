@@ -1,0 +1,119 @@
+[
+ {
+  "split": "test",
+  "config": "fixed 3000",
+  "n": 119,
+  "hit": 0.824,
+  "coverage": 0.627,
+  "avg_chars": 2851,
+  "p90_chars": 2973
+ },
+ {
+  "split": "test",
+  "config": "fixed 4500",
+  "n": 119,
+  "hit": 0.874,
+  "coverage": 0.685,
+  "avg_chars": 4340,
+  "p90_chars": 4481
+ },
+ {
+  "split": "test",
+  "config": "fixed 6000",
+  "n": 119,
+  "hit": 0.933,
+  "coverage": 0.764,
+  "avg_chars": 5821,
+  "p90_chars": 5948
+ },
+ {
+  "split": "test",
+  "config": "neighbours base3000 cap6000 top3",
+  "n": 119,
+  "hit": 0.849,
+  "coverage": 0.728,
+  "avg_chars": 4118,
+  "p90_chars": 4768
+ },
+ {
+  "split": "test",
+  "config": "neighbours base3000 cap5000 top2",
+  "n": 119,
+  "hit": 0.832,
+  "coverage": 0.686,
+  "avg_chars": 3685,
+  "p90_chars": 4137
+ },
+ {
+  "split": "test",
+  "config": "neighbours base4000 cap7000 top3",
+  "n": 119,
+  "hit": 0.874,
+  "coverage": 0.754,
+  "avg_chars": 5043,
+  "p90_chars": 5696
+ },
+ {
+  "split": "test",
+  "config": "category tiers 3000/5000/7500",
+  "n": 119,
+  "hit": 0.882,
+  "coverage": 0.712,
+  "avg_chars": 4888,
+  "p90_chars": 7448
+ },
+ {
+  "split": "test",
+  "config": "category tiers + neighbours(top2)",
+  "n": 119,
+  "hit": 0.891,
+  "coverage": 0.762,
+  "avg_chars": 5634,
+  "p90_chars": 8300
+ },
+ {
+  "split": "test",
+  "config": "ratio .5 floor2000 cap6000",
+  "n": 119,
+  "hit": 0.933,
+  "coverage": 0.764,
+  "avg_chars": 5821,
+  "p90_chars": 5948
+ },
+ {
+  "split": "test",
+  "config": "ratio .6 floor3000 cap6000",
+  "n": 119,
+  "hit": 0.933,
+  "coverage": 0.764,
+  "avg_chars": 5749,
+  "p90_chars": 5943
+ },
+ {
+  "split": "test",
+  "config": "ratio .4 floor3000 cap7000",
+  "n": 119,
+  "hit": 0.95,
+  "coverage": 0.797,
+  "avg_chars": 6818,
+  "p90_chars": 6958
+ },
+ {
+  "split": "test",
+  "config": "combo .6 floor2500 cap6000 top2",
+  "n": 119,
+  "hit": 0.933,
+  "coverage": 0.767,
+  "avg_chars": 5834,
+  "p90_chars": 5965
+ },
+ {
+  "split": "test",
+  "config": "combo .5 floor3000 cap7000 top3",
+  "n": 119,
+  "hit": 0.95,
+  "coverage": 0.802,
+  "avg_chars": 6859,
+  "p90_chars": 6975
+ }
+]

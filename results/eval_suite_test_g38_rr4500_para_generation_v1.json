@@ -1,0 +1,3526 @@
+{
+ "run": "results/gen_eval_test_g38_rr4500_para_generation_v1.json",
+ "benchmark_version": 2,
+ "judge_model": "gemini-3.5-flash",
+ "overall": {
+  "n_answerable": 119,
+  "n_unanswerable": 0,
+  "false_abstain_rate": 0.092,
+  "unanswerable_abstain_rate": null,
+  "invalid_rate": 0.017,
+  "citation_validity": 0.991,
+  "retrieval_hit": 0.958,
+  "key_number_recall": 0.674,
+  "qualifier_recall": 0.489,
+  "answers_with_unsupported_numbers": 0.0,
+  "correct_rate": 0.639,
+  "partial_rate": 0.235,
+  "incorrect_rate": 0.008
+ },
+ "by_source": {
+  "paraphrase_llm": {
+   "n_answerable": 119,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.092,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.017,
+   "citation_validity": 0.991,
+   "retrieval_hit": 0.958,
+   "key_number_recall": 0.674,
+   "qualifier_recall": 0.489,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.639,
+   "partial_rate": 0.235,
+   "incorrect_rate": 0.008
+  }
+ },
+ "by_category": {
+  "Anti-Assignment": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.167,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": null,
+   "qualifier_recall": 0.0,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.5,
+   "partial_rate": 0.333,
+   "incorrect_rate": 0.0
+  },
+  "Audit Rights": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 1.0,
+   "qualifier_recall": 1.0,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.833,
+   "partial_rate": 0.167,
+   "incorrect_rate": 0.0
+  },
+  "Cap On Liability": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.167,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 0.95,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.833,
+   "qualifier_recall": 0.778,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.667,
+   "partial_rate": 0.167,
+   "incorrect_rate": 0.0
+  },
+  "Change Of Control": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.688,
+   "qualifier_recall": 0.583,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.833,
+   "partial_rate": 0.167,
+   "incorrect_rate": 0.0
+  },
+  "Exclusivity": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 1.0,
+   "qualifier_recall": 0.583,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.833,
+   "partial_rate": 0.167,
+   "incorrect_rate": 0.0
+  },
+  "Governing Law": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": null,
+   "qualifier_recall": null,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 1.0,
+   "partial_rate": 0.0,
+   "incorrect_rate": 0.0
+  },
+  "Insurance": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.167,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.827,
+   "qualifier_recall": 1.0,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.833,
+   "partial_rate": 0.0,
+   "incorrect_rate": 0.0
+  },
+  "Ip Ownership Assignment": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.0,
+   "qualifier_recall": 1.0,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.833,
+   "partial_rate": 0.167,
+   "incorrect_rate": 0.0
+  },
+  "License Grant": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 0.833,
+   "key_number_recall": 1.0,
+   "qualifier_recall": 0.833,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.333,
+   "partial_rate": 0.667,
+   "incorrect_rate": 0.0
+  },
+  "Liquidated Damages": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.444,
+   "qualifier_recall": 0.0,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.333,
+   "partial_rate": 0.667,
+   "incorrect_rate": 0.0
+  },
+  "Minimum Commitment": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.333,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 0.917,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 1.0,
+   "qualifier_recall": 0.0,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.5,
+   "partial_rate": 0.167,
+   "incorrect_rate": 0.0
+  },
+  "Non-Compete": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.667,
+   "qualifier_recall": 0.5,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 1.0,
+   "partial_rate": 0.0,
+   "incorrect_rate": 0.0
+  },
+  "Notice Period To Terminate Renewal": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.167,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 0.833,
+   "key_number_recall": 0.833,
+   "qualifier_recall": 0.0,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.833,
+   "partial_rate": 0.0,
+   "incorrect_rate": 0.0
+  },
+  "Post-Termination Services": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.167,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 0.958,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.3,
+   "qualifier_recall": 0.25,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.167,
+   "partial_rate": 0.5,
+   "incorrect_rate": 0.0
+  },
+  "Renewal Term": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 1.0,
+   "qualifier_recall": 0.833,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 1.0,
+   "partial_rate": 0.0,
+   "incorrect_rate": 0.0
+  },
+  "Revenue/Profit Sharing": {
+   "n_answerable": 5,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.0,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 0.971,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.75,
+   "qualifier_recall": null,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.6,
+   "partial_rate": 0.4,
+   "incorrect_rate": 0.0
+  },
+  "Termination For Convenience": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.167,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 0.833,
+   "key_number_recall": 0.367,
+   "qualifier_recall": 0.25,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.5,
+   "partial_rate": 0.333,
+   "incorrect_rate": 0.0
+  },
+  "Uncapped Liability": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.167,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.167,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.75,
+   "qualifier_recall": 0.083,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.5,
+   "partial_rate": 0.167,
+   "incorrect_rate": 0.0
+  },
+  "Volume Restriction": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.167,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 0.667,
+   "key_number_recall": 0.467,
+   "qualifier_recall": 0.0,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.333,
+   "partial_rate": 0.333,
+   "incorrect_rate": 0.167
+  },
+  "Warranty Duration": {
+   "n_answerable": 6,
+   "n_unanswerable": 0,
+   "false_abstain_rate": 0.333,
+   "unanswerable_abstain_rate": null,
+   "invalid_rate": 0.0,
+   "citation_validity": 1.0,
+   "retrieval_hit": 1.0,
+   "key_number_recall": 0.25,
+   "qualifier_recall": 0.667,
+   "answers_with_unsupported_numbers": 0.0,
+   "correct_rate": 0.333,
+   "partial_rate": 0.333,
+   "incorrect_rate": 0.0
+  }
+ },
+ "records": [
+  {
+   "id": "p0001",
+   "type": "scoped_answerable",
+   "category": "Governing Law",
+   "question": "what state law applies to the Vericelcorp supply agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Agreement, and all claims arising under or in connection with it, are governed by and interpreted in accordance with the substantive laws of the State of New York, without regard to conflict of law principles thereof.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4264,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly conveys the substance of the gold clause, stating that the substantive laws of the State of New York apply without regard to conflict of law principles."
+   }
+  },
+  {
+   "id": "p0002",
+   "type": "scoped_answerable",
+   "category": "Governing Law",
+   "question": "what's the governing law for the Operaltd service agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Agreement (and any question regarding its subsistence, effect, or termination) is to be interpreted in accordance with the laws of India, save for that body of law which governs the conflict of laws.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4463,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer is a near-exact match to the gold clause, conveying all key details and qualifiers."
+   }
+  },
+  {
+   "id": "p0003",
+   "type": "scoped_answerable",
+   "category": "Governing Law",
+   "question": "whats the governing law on the Upjohn manufacturing and supply agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "This Agreement and all Actions (whether in contract or tort) based upon, arising out of, or relating to the Agreement or its negotiation, execution, or performance are governed by and construed in accordance with the Law of the State of Delaware, without regard to any Laws or principles that would result in the application of the Laws of any other jurisdiction. The Parties expressly waive any right to demand or seek the application of any other governing Law. Except as otherwise specifically provided in the Agreement, Tax matters are exclusively governed by the Tax Matters Agreement.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4471,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies the governing law as the State of Delaware and includes the key qualifiers from the gold clause."
+   }
+  },
+  {
+   "id": "p0004",
+   "type": "scoped_answerable",
+   "category": "Governing Law",
+   "question": "what's the governing law for the Dynamexinc transportation services agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Agreement is governed and construed in accordance with the laws of the Province of Ontario.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 16,
+   "chars": 4233,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies the governing law as the laws of the Province of Ontario, matching the gold clause."
+   }
+  },
+  {
+   "id": "p0005",
+   "type": "scoped_answerable",
+   "category": "Governing Law",
+   "question": "what law applies to the Ofgbancorp outsourcing agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The validity, construction, and interpretation of the Agreement and the rights and duties of the parties are governed by the internal laws of the State of New York, excluding its principles of conflict of laws.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4192,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly conveys the substance of the gold clause, stating that the agreement is governed by the internal laws of the State of New York, excluding its conflict of laws principles."
+   }
+  },
+  {
+   "id": "p0006",
+   "type": "scoped_answerable",
+   "category": "Governing Law",
+   "question": "governing law for Precheck Health Services distributor agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Agreement is construed in accordance with and governed by the laws of the State of Texas, without regard to principles of conflicts of laws.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4481,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately states that the agreement is governed by the laws of the State of Texas without regard to conflicts of laws, matching the gold clause."
+   }
+  },
+  {
+   "id": "p0007",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "does the Sonos manufacturing agreement let either party assign it to a third party without getting consent first?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Generally, no party may assign its rights or delegate its obligations, in whole or in part, without the prior written consent of the other party. However, either party may assign without prior consent in two circumstances:\n1. An assignment by Sonos or IAC of its rights and obligations to a wholly-owned subsidiary.\n2. An assignment of all its rights and delegation of all its obligations as part of a merger, reorganization, or sale of all or substantially all its assets, provided it is not to a direct competitor of the non-assigning party.\n\nAny attempted assignment or delegation in violation of these provisions without prior written consent is void.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4187,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The gold clause does not contain an exception allowing assignment without consent in the event of a merger, reorganization, or sale of assets."
+    ],
+    "reason": "The answer incorrectly adds a second exception regarding mergers, reorganizations, or asset sales that is not supported by the provided gold clause."
+   }
+  },
+  {
+   "id": "p0008",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "can either side transfer the Niceltd outsourcing agreement to a third party without getting consent first?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Neither party may in any way sell, transfer, assign, sub-contract, or otherwise dispose of any of the rights, privileges, duties, and obligations granted or imposed under the Agreement. For Contractor, it may only sub-contract some of its obligations upon NICE's prior written approval and subject to the terms and limitations of that approval (while remaining obligated). However, while the contract introduces an exception for NICE stating \"However, NICE may,\", the following text is omitted from the excerpts, so the excerpts do not disclose whether or under what circumstances NICE is permitted to transfer without consent.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4303,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "NICE may transfer or assign its rights and obligations to a NICE Affiliate at its discretion, provided NICE remains jointly and severally liable with the Affiliate and the assignee signs the Agreement."
+    ],
+    "reason": "The answer correctly states the general prohibition on transfer but incorrectly claims the text detailing NICE's exception was omitted, thereby missing the specific conditions under which NICE can transfer to an affiliate without consent."
+   }
+  },
+  {
+   "id": "p0009",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "can either side assign the Abilityinc services agreement to another company without getting consent first?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement:\n\n- Provider cannot assign the agreement or any rights without consent: Provider may not assign, delegate, or otherwise transfer either the Agreement or any of its rights, interests, or obligations without the prior written approval of Recipient.\n- Recipient has limited express rights to assign without consent: Recipient may freely assign its rights under the Agreement to receive the Services to any of its affiliates. \n\nThe provided excerpts do not specify whether Recipient may assign the Agreement as a whole or assign to non-affiliate companies without consent.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4166,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly states that the Provider cannot assign the agreement without the Recipient's prior written consent, which directly conveys the substance of the gold clause."
+   }
+  },
+  {
+   "id": "p0010",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "can either side transfer the Operaltd service agreement to a third party without getting consent first?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "No. Under Section 10.5, the Agreement may not be assigned, delegated, or otherwise transferred, in whole or in part, by operation of law or otherwise, by a Party without the other Party's express prior written consent. Any attempted assignment, delegation, or transfer in violation of this requirement will be null and void.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4331,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly states that neither party can transfer the agreement without the other party's express prior written consent, which perfectly matches the gold clause."
+   }
+  },
+  {
+   "id": "p0011",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "can either side transfer the Kitov Pharma manufacturing agreement to a third party without getting prior consent?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain the terms governing whether either party may assign or transfer the agreement to a third party with or without prior consent.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4456,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0012",
+   "type": "scoped_answerable",
+   "category": "Anti-Assignment",
+   "question": "can either side assign the Dynamexinc transportation services agreement to another company without asking for permission?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "No. Neither Party may assign the Agreement, or any part of it, without the prior written consent of the other Party.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4258,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately states that neither party can assign the agreement without the prior written consent of the other party, which directly answers the question based on the gold clause."
+   }
+  },
+  {
+   "id": "p0013",
+   "type": "scoped_answerable",
+   "category": "Cap On Liability",
+   "question": "does the Accurayinc distributor agreement limit liability and if so what is the cap?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes, the agreement limits liability. Under Section 11.2, neither party is liable for special, incidental, consequential, punitive, or tort damages (without affecting strict product liability under mandatory applicable law, Section 10, confidentiality obligations, and except for breaches associated with unauthorized use of intellectual property). Under Section 11.3, the total aggregate liability of one party to another party for any claim relating to any breach of the Agreement (or any Purchase Order or other agreement entered into in connection with it) is capped at \"the aggregate amount of the purchase prices paid by Distributor to Accuray for Products pursuant to this Agreement (or any Purchase Order or other Agreement\". This cap applies without affecting Section 10 or confidentiality obligations, and except for liability (i) relating to any breach associated with the unauthorized use of Intellectual Property, (ii) arising from intentional breach or willful misconduct, or (iii) arising from non-compliance with any mandatory applicable law or regulation.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4462,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.5,
+    "qualifier_recall": 0.3333333333333333,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "the 12-month lookback period for calculating the aggregate purchase prices paid",
+     "the deduction of other claims paid or payable during that 12-month period"
+    ],
+    "reason": "The answer correctly identifies the liability limits and the cap, but it cuts off the definition of the cap, omitting the crucial 12-month lookback period and the deduction of other claims."
+   }
+  },
+  {
+   "id": "p0014",
+   "type": "scoped_answerable",
+   "category": "Cap On Liability",
+   "question": "does the Pfsfunds services agreement have a liability cap and if so how much is it",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided contract excerpts do not mention whether the agreement contains a liability cap or what any such cap amount would be.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4260,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0015",
+   "type": "scoped_answerable",
+   "category": "Cap On Liability",
+   "question": "whats the liability cap amount under the Imine distributor agreement if there is one",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under Section 13.1, JRVS's liability arising out of the agreement is capped such that in no event shall it exceed \"THE AMOUNT RECEIVED BY JRVS FROM THE DISTRIBUTOR HEREUNDER FOR THE PRODUCT GIVING RISE TO THE LIABILITY.\" The excerpts do not provide a liability cap amount for the Distributor.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4148,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately identifies the liability cap for JRVS as the amount received by JRVS from the distributor for the product giving rise to the liability, and correctly notes that no cap is specified for the distributor."
+   }
+  },
+  {
+   "id": "p0016",
+   "type": "scoped_answerable",
+   "category": "Cap On Liability",
+   "question": "does the Vericelcorp supply agreement cap liability and if so how much is it?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Section 7.6 limits liability by providing that neither party shall be liable for any special, incidental, exemplary, or consequential damages of any kind (including lost profits), regardless of the form of action (whether in contract, tort, negligence, breach of statutory duty, or otherwise), even if informed of the possibility of such damages in advance. Additionally, no limits on indemnification or liability set forth in the License Agreement apply to this Agreement. The excerpts do not specify any monetary cap amount, as the subsequent text in Section 7.6 is redacted as \"[***]\".",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4133,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately reflects the limitation of liability for special, incidental, exemplary, or consequential damages and correctly notes that any specific monetary cap is redacted in the text."
+   }
+  },
+  {
+   "id": "p0017",
+   "type": "scoped_answerable",
+   "category": "Cap On Liability",
+   "question": "what is the liability cap amount under the Ferroglobe outsourcing agreement, if there is one?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under Section 10.3, the liability of EIT is limited to, and will not exceed, a value equal to the contractual value as per clause 7.1. Pursuant to clause 7.1, the total annual amount to be paid (excluding taxes) for the year 2009 is TWO HUNDRED THOUSAND EUROS (200,000 \u20ac), fixed at A HUNDRED THOUSAND EUROS (100,000 \u20ac) per factory for the two factories of Silicon Smelters (Polokwane and Rand Carbide), subject to a pro rata reduction for the rest of the annual period if one of the factories closes down.",
+   "citations_valid": 0.75,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4393,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly states that the liability of EIT is limited to the contractual value as per clause 7.1, and provides the specific details of that contractual value."
+   }
+  },
+  {
+   "id": "p0018",
+   "type": "scoped_answerable",
+   "category": "Cap On Liability",
+   "question": "whats the liability cap in the Dynamexinc transportation services agreement and how much is it",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement specifies liability caps for indemnification/general liability and for freight loss, damage, or delay:\n\n1. General/Indemnification Liability Cap: Under Section 8.2, notwithstanding anything contained to the contrary, the indemnifying party's liability to the other hereunder \"shall not exceed the insurance coverage set out in Section 9.0.\" The required insurance coverages under Section 9.1 are:\n- Cargo liability insurance with a combined single limit of not less than One Hundred Thousand dollars ($100,000.00) inclusive per occurrence.\n- Automobile, non-owned automobile, fleet, comprehensive general, public and property liability insurance with a limit of not less than Two Million dollars ($2,000,000.00) inclusive of bodily injury and property damage for any one occurrence arising out of one (1) cause.\n\n2. Freight Loss, Damage, or Delay: Under Section 6.3, liability for loss, damage, or delay to Freight while in a party's care, custody, or control \"shall not exceed the other Party's contractual liability to its customers.\" The contract of carriage with customers limits liability for loss, damage, or delay (including consequential loss) to Four Dollars and Forty One Cents ($4.41) per kilogram or Two Dollars ($2.00) per pound, \"unless a higher value has been declared for insurance purposes.\"",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 16,
+   "chars": 4478,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and comprehensively covers all the liability caps mentioned in the gold clause, including the specific dollar amounts and conditions."
+   }
+  },
+  {
+   "id": "p0019",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "what kind of audit or inspection rights do we have in the Netgear distributor agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the Agreement, NETGEAR has the following inspection and review rights:\n\n1. Business Information and Site Visits: NETGEAR may request access to information about Distributor's business reasonably required to insure compliance with the terms of the Agreement, and Distributor must grant the right for a NETGEAR representative to visit Distributor's place of business during normal business hours at a mutually agreed upon time to examine such information.\n\n2. Record Review: Distributor is required to keep suitable records to demonstrate compliance with the Agreement. NETGEAR or its representative may review these records during normal business hours, at NETGEAR's cost, for the sole purpose of determining Distributor's compliance with the Agreement.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4359,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "the limitation that NETGEAR may request access to information not more than twice per year"
+    ],
+    "reason": "The answer accurately describes the inspection and review rights but omits the frequency limitation of not more than twice per year."
+   }
+  },
+  {
+   "id": "p0020",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "what rights do we have to audit or inspect under the Imine distributor agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement specifies the following audit and inspection rights for JRVS and the Distributor (note that Section 3.4 and the RMA procedures referenced are not included in the excerpts):\n\n\u2022 JRVS Audit Rights: JRVS is entitled at any time to audit the Distributor's books and records upon reasonable notice to confirm the accuracy of the Reports set forth in Section 3.4, provided that no more than one such audit may be conducted in any three-month period. Any JRVS-elected audit must be conducted at JRVS's own expense during normal business hours, and the Distributor must provide reasonable assistance. In addition, the Distributor must provide JRVS with its audited financial statements within three (3) months of the end of its fiscal year.\n\n\u2022 Distributor Inspection Rights: The Distributor has thirty (30) days (the \"Inspection Period\") upon receipt of each shipment to inspect and test the Products, and must promptly notify JRVS if it determines any unit of Products is defective.\n\n\u2022 JRVS Inspection Rights: JRVS will inspect all Products returned pursuant to the RMA procedures (and will not replace products if the defect is due to misuse, neglect, alteration, or improper storage by the Distributor).",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4338,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and completely conveys all the details from the gold clause regarding JRVS's audit rights and the requirement for audited financial statements."
+   }
+  },
+  {
+   "id": "p0021",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "does the Ofgbancorp outsourcing agreement give us any audit or inspection rights?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The excerpts do not grant Customer a direct right to inspect or audit Metavante itself. However, they establish the following audit- and examination-related provisions: (1) Metavante must cause an annual third-party review of its operations and related internal controls conducted by its independent auditors in accordance with SAS 70 of the AICPA for Type II audits, and provide Customer with one copy of the resulting audit report; (2) Customer Data and other Confidential Information are subject to regulation and examination by appropriate auditors and regulatory agencies to the same extent as if on Customer's premises; and (3) records maintained and produced under the Agreement must be available at the Operations Center at all times for examination and audit by governmental agencies having jurisdiction over Customer's business (including Federal, State, or Puerto Rico Regulators, who may receive reports and information directly from Metavante).",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4154,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies that there is no direct audit right for the customer, but accurately captures the gold clause's provision that records must be available for examination and audit by governmental agencies having jurisdiction over the customer's business."
+   }
+  },
+  {
+   "id": "p0022",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "can we audit or inspect anything under the Operaltd service agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, inspection and audit-related provisions include:\n\n1. Review and Assessment: PC Financial has the right to continuous review and assess the Services provided by Mobimagic and provide necessary suggestions towards the Services.\n2. External Auditors/Inspection for Differences: If the cause of a difference remains undetermined after reasonable efforts by both Parties to negotiate and solve problems together, an independent third party (e.g., external auditors) may be employed to give an inspection, with the costs borne by the Parties according to their respective faults.\n3. Regulatory Inspection: Both Parties acknowledge and confirm that the Reserve Bank of India (\"RBI\") or persons authorized by it has the right to access and inspect PC Financial's documents, records of Service transactions, and other necessary information related to the Services or Activity given to, stored, or processed by Mobimagic within a reasonable time.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4396,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly includes the regulatory inspection rights of the Reserve Bank of India as specified in the gold clause, along with other audit-related provisions."
+   }
+  },
+  {
+   "id": "p0023",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "what are our audit or inspection rights under the Sonos manufacturing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, Sonos has the following audit and inspection rights:\n\n1. Plant, Process, and Quality Inspections: Upon [*] prior written notice, Sonos or its representatives may inspect and audit, at Sonos' expense, IAC's factory, purchasing processes, manufacturing processes, quality program, physical inventory count, and supporting documentation (including reports, quality test data, and training documents/certificates). Inspections must occur at a reasonable time during normal operating hours, and IAC must reasonably furnish relevant documentation. These inspections/audits are limited to [*], except in cases of an identified quality issue, where Sonos may inspect IAC's facility and review processes and documentation at any time upon providing written notice [*] in advance. Subject to prior written approval of IAC's vendor or subcontractor, Sonos or its representatives may also inspect such vendor or subcontractor.\n\n2. On-Site Floor Presence: Sonos has the right at all times to have employees or authorized representatives on IAC's manufacturing floor to oversee and collect manufacturing information regarding the mass production, repair, or rework of Products.\n\n3. Sonos Tools: Sonos may inspect any Sonos Tools in IAC's control at any time upon at least forty-eight (48) hours advance notice.\n\n4. Financial / Books and Records Audits: No more than once per year during the term, Sonos has the right, [*], to examine and audit IAC's books and records related to Sonos [*], with IAC required to retain accurate and complete records used in calculating Sonos payment obligations during the term and for [*] thereafter.\n\n5. Cancellation / Reduction Charges: Prior to payment under that section, Sonos may audit all relevant documents to ensure IAC suffered actual losses reasonably approximating Purchase Order cancellation or Rolling Forecast quantity reduction charges.\n\n6. Pricing Verification: Sonos reserves the right to audit and measure any manufacturing or test process or cycle time, and review relevant IAC documentation, to verify accurate calculation of Product pricing.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4285,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer is highly accurate and covers all the audit and inspection rights detailed in the gold clause, including the specific notice periods, limitations, and types of audits."
+   }
+  },
+  {
+   "id": "p0024",
+   "type": "scoped_answerable",
+   "category": "Audit Rights",
+   "question": "what does the Dynamexinc transportation services agreement say about audit and inspection rights?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Regarding audit and inspection rights, the agreement provides:\n\n\u2022 Auditor validation: Either Party has the right to request the other Party to provide, through an auditor agreed to by the Parties, validation of the information and data referred to in the agreement.\n\n\u2022 Security procedures and inspections: Each Party must implement and put in place security and investigation procedures to ensure the protection and security of Freight. These procedures must include spot checks, inspections, reporting, investigations, and any other procedures to ensure Services are provided as required and in accordance with industry standards.\n\n\u2022 Freight inspection limitation: Neither Dynamex nor Purolator is under any obligation or duty whatsoever to open for prior inspection any Freight tendered to Dynamex pursuant to the Agreement.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4409,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys the substance of the gold clause regarding audit rights, and the extra details provided do not contradict it."
+   }
+  },
+  {
+   "id": "p0025",
+   "type": "scoped_answerable",
+   "category": "Renewal Term",
+   "question": "how long does the Staar Surgical distributor agreement renew for",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Agreement may be renewed for successive one (1) year periods if STAAR and Distributor expressly agree in writing and in their sole discretion to renew prior to the termination date or any successive renewal term.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4394,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 0.3333333333333333,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly states that the agreement may be renewed for successive one-year periods upon mutual written agreement, which matches the gold clause."
+   }
+  },
+  {
+   "id": "p0026",
+   "type": "scoped_answerable",
+   "category": "Renewal Term",
+   "question": "how long does the Zounds Hearing manufacturing design marketing agreement renew for?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Agreement renews automatically for successive one-year terms unless and until one Party gives notification of termination with at least sixty (60) days written notice.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4338,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly conveys the substance of the gold clause, stating that the agreement renews automatically for successive one-year terms unless terminated with at least sixty days' written notice."
+   }
+  },
+  {
+   "id": "p0027",
+   "type": "scoped_answerable",
+   "category": "Renewal Term",
+   "question": "how long does the Sonos manufacturing contract renew for",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement automatically renews for additional successive one (1) year periods, unless written notice of non-renewal is received no later than six (6) months prior to the expiration of the then current term.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4365,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly conveys the substance of the gold clause, including the renewal period of one year and the notice requirement of six months."
+   }
+  },
+  {
+   "id": "p0028",
+   "type": "scoped_answerable",
+   "category": "Renewal Term",
+   "question": "how long does the Fuse Medical distributor agreement renew for",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Following the initial term of one (1) year, the agreement continues indefinitely until terminated by either party giving at least twelve (12) months' prior written notice to expire on or after the expiry date of the initial term (subject to clause 11.2).",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4422,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly captures the renewal terms, stating that it continues indefinitely subject to 12 months' prior written notice."
+   }
+  },
+  {
+   "id": "p0029",
+   "type": "scoped_answerable",
+   "category": "Renewal Term",
+   "question": "how long does the Vericelcorp supply agreement renew for",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under Section 8.1, the Agreement's Initial Term can first be extended by an additional twenty-four (24) months if Vericel provides notice at least twenty-four (24) months prior to the end of the Initial Term. Following the Initial Term (including any such extension), the Agreement may be extended on a yearly basis up to ten (10) years at Vericel's sole discretion, with renewal notice provided no later than twelve (12) months prior to the expiry of any yearly extension. In total, unless otherwise agreed by the Parties, the Term (including the Initial Term, any extension thereof, and any Renewal Terms) cannot exceed fifteen (15) years.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4219,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 0.6666666666666666,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and comprehensively states that the agreement can be renewed on a yearly basis for up to ten years, including all the conditions, notice periods, and the overall fifteen-year limit mentioned in the gold clause."
+   }
+  },
+  {
+   "id": "p0030",
+   "type": "scoped_answerable",
+   "category": "Renewal Term",
+   "question": "how long does the Kitov Pharma manufacturing agreement renew for?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Following the Initial Term, the agreement automatically renews for additional periods of **** (each a \"Renewal Term\"), unless a Party provides written notification of non-renewal to the other Party at least **** of the Initial Term or a Renewal Term. The specific duration is redacted as \"****\" in the contract text.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 16,
+   "chars": 4478,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately quotes the renewal clause and correctly notes that the specific duration is redacted as '****' in the contract text."
+   }
+  },
+  {
+   "id": "p0031",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "can either side terminate the Pfsfunds services agreement without cause?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Either party may terminate the Agreement without the payment of any penalty upon sixty (60) days' written notice to the other party. Upon termination, the Trust must pay the Adviser such compensation as may be payable for the period prior to the effective date of such termination.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4208,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly states that either party can terminate the agreement without penalty upon sixty days' written notice, which matches the gold clause."
+   }
+  },
+  {
+   "id": "p0032",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "Precheck Health Services distributor agreement can either party terminate for convenience without cause?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Either party may terminate the agreement without cause upon (30) days written notice. In the event of termination, neither party, their heirs, nor their successors may issue any challenge whatsoever to contest the termination. Additionally, the Distributor is entitled to receive all orders accepted by the Principal prior to the date of termination and may sell the ordered Products in the Territory, with payment to be made upon shipment.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4464,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.3333333333333333,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly states that either party may terminate the agreement without cause upon 30 days written notice, which matches the substance of the gold clause."
+   }
+  },
+  {
+   "id": "p0033",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "does the Vaxcyte supply agreement let either party terminate without cause?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information on whether either party may terminate the Supply Agreement without cause.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4282,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0034",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "can either party terminate the Ofgbancorp outsourcing agreement for convenience or without cause?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The excerpts provide that Customer may terminate for convenience or for any reason: \"Except as set forth in paragraph 3 of this Schedule, if Customer elects to terminate this Agreement or any Service for any reason, Customer shall pay Metavante the termination fee computed in accordance with Section 8.4 of this Agreement.\" The excerpts do not contain any provision granting Metavante (or either party generally) the right to terminate for convenience or without cause.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4400,
+   "retrieval_hit": false,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "qualifier_recall": 0.5,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "Customer must provide six months' written notice to terminate.",
+     "Metavante may withdraw any Services upon 90 days' written notice if it is withdrawing them from its entire client base."
+    ],
+    "reason": "The answer correctly notes that the Customer can terminate for any reason, but it misses the six-month notice requirement for the Customer and incorrectly claims Metavante has no right to withdraw services for convenience."
+   }
+  },
+  {
+   "id": "p0035",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "can either side just terminate the Cardlytics maintenance agreement (no. 1) without cause?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "No, both sides cannot terminate without cause. Under Section 5.1, Bank of America may terminate the Agreement, an Order, and/or any Customization Schedule(s) for convenience, without cause, at any time without further charge or expense upon at least forty-five (45) calendar days prior written notice to Supplier (and may terminate Maintenance Services under any Product License Schedule or Order for convenience at any time). The provided excerpts do not grant Supplier (Cardlytics) a right to terminate the Agreement without cause.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4281,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.5,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies that only Bank of America can terminate the agreement without cause, while the supplier (Cardlytics) does not have this right, accurately reflecting the gold clause."
+   }
+  },
+  {
+   "id": "p0036",
+   "type": "scoped_answerable",
+   "category": "Termination For Convenience",
+   "question": "can either party end the Mplxlp transportation services agreement without cause?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The excerpts do not provide a general right for either party to terminate the agreement without cause at any time. Specifically, Section 10.1 provides that the Agreement may not be terminated except as expressly provided therein, nor amended or waived without prior written consent of both Parties. \n\nHowever, the excerpts specify the following rights that do not require cause:\n1. Non-renewal/End of Term: Either Party may terminate the Agreement by providing written notice of its intent to terminate at least six (6) months prior to the end of the Initial Term or the then-current five-year Extension Period.\n2. Pre-commencement termination by Shipper: Excerpt [9] references Shipper deciding to terminate after the Effective Date but prior to the commencement of transportation service on the Pipeline while MPL is in compliance, but the excerpts cut off and do not include the remainder of this provision.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4292,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "the requirement that Shipper must notify MPL of its decision to terminate within one hundred and eighty (180) days of the Project's in-service date"
+    ],
+    "reason": "The answer correctly identifies the Shipper's right to terminate prior to the commencement of transportation service, but it misses the specific 180-day notice requirement."
+   }
+  },
+  {
+   "id": "p0037",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "what insurance coverage needs to be maintained in the Ofgbancorp outsourcing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, if available at a reasonable cost, Metavante must continue to pay for and maintain in full force and effect during the Term the following insurance coverages:\n\n1. Workers' compensation and employers' liability insurance: limits conforming to the greater of the amount required by Wisconsin applicable state statutory law or one million dollars ($1,000,000) each accident, including occupational disease coverage;\n2. Commercial general liability insurance: limits not less than three million dollars ($3,000,000) combined single limit for bodily injury, death, and property damage, including personal injury, contractual liability, independent contractors, broad-form property damage, and products and completed operations coverage;\n3. Commercial automobile liability insurance: limits not less than one million dollars ($1,000,000) each occurrence combined single limit of liability for bodily injury, death, and property damage, including owned and non-owned and hired automobile coverages, as applicable;\n4. Commercial Blanket Bond: including Electronic & Computer Crime or Unauthorized Computer Access coverage, in the amount of not less than ten million dollars ($10,000,000); and\n5. Professional liability insurance (Errors and Omissions): limits not less than three million dollars ($3,000,000) annual aggregate for all claims each policy year for computer programming and electronic data processing services.\n\nAdditionally, to the extent any required insurance is purchased on a \"claims-made\" basis, it must cover all prior acts of Metavante during the Term and be continuously maintained until at least four (4) years beyond the expiration or termination of the Term, or Metavante must purchase \"tail\" coverage to provide coverage for at least four (4) years from either event.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4220,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly captures all the insurance coverages, limits, and conditions specified in the gold clause."
+   }
+  },
+  {
+   "id": "p0038",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "what insurance coverage is required to be kept in place under the Wppplc service agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, the Executive is entitled to:\n- Membership of a private medical insurance scheme for the Executive, his spouse or civil partner, and children under 21 (or 24 if in full-time education), in partial spend of the fixed benefits allowance;\n- Membership of a Group income protection plan and life assurance cover, paid for by the Company;\n- The benefit of cover under such directors and officers liability insurance policy as may be maintained by the Company from time to time.\n\nHowever, no insurance is strictly required to be kept in place, as the Company has the right at its sole discretion to alter the cover provided, alter any term of any insurance scheme, or cease to provide (without replacement) any insurance scheme or cover at any time. Participation is also subject to scheme terms, provider rules, satisfying normal underwriting requirements, and premiums being at a rate the Company considers reasonable.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4172,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.6666666666666666,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and comprehensively covers all the insurance benefits, conditions, and the company's right to alter or cease coverage as detailed in the gold clause."
+   }
+  },
+  {
+   "id": "p0039",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "Sonos manufacturing agreement what insurance coverage do we have to keep",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The contract excerpts specify insurance requirements for IAC (and a redacted party [*]), but do not state any insurance coverage that Sonos is required to maintain:\n\n1. Property Insurance on Sonos Tools: IAC must keep Sonos Tools fully covered under IAC's property insurance at all times and without expense to Sonos (Section 7.3.1).\n2. Compliance with Laws: IAC and all persons furnished by IAC must comply at their own expense with all applicable Environmental, Occupational Health and Safety laws, ordinances, regulations, and codes, including the identification and procurement of required insurance (Section 13.3).\n3. General Liability/Obligations Coverage: Under Section 16.13, a redacted party ([*]) must maintain insurance policies with reputable insurers in amounts and coverage that secure its obligations and potential liabilities under the Agreement. That party is responsible for all premiums, deductibles, and retentions, and after the Agreement expires or terminates, must either maintain an active policy or purchase an extended reporting period covering claims first made and reported to the insurer within 2 years after expiration or termination.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4483,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys all the requirements from the gold clause, including the obligations of the redacted party [*] regarding insurance coverage, premiums, and the 2-year extended reporting period after termination."
+   }
+  },
+  {
+   "id": "p0040",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "what insurance do we have to carry under the Cardlytics maintenance agreement (no. 1)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under Section 26 of the agreement, Supplier (and its Subcontractors) must at its own expense continuously maintain throughout the Term the following insurance with companies rated A-VII or better by A.M. Best:\n\n1. Worker's Compensation Insurance: complying fully with the statutory requirements of all applicable state and federal laws.\n2. Employers' Liability Insurance: minimum limits of $1,000,000 per accident for bodily injury and $1,000,000 per employee/aggregate for disease.\n3. Commercial General Liability Insurance: minimum combined single limit of $1,000,000 per occurrence and $2,000,000 aggregate for bodily injury, death, property damage, and personal injury, specifically covering infringement of Intellectual Property Rights, and including products/completed operations and contractual liability coverage.\n4. Business Automobile Liability Insurance: covering all owned, hired, and non-owned vehicles and equipment used by Supplier, with a minimum combined single limit of $1,000,000 for injury, death, and/or property damage.\n5. Excess coverage: covering Employers' Liability, Commercial General Liability, and Business Automobile Liability with a per occurrence limit of $5,000,000 (satisfiable via an Umbrella/Excess Liability policy).\n6. Technology Errors and Omissions Insurance: minimum limits of not less than $5,000,000 covering liabilities arising from errors, omissions, etc., in rendering computer or information technology services.\n7. Fidelity Bond or Crime coverage: for dishonest acts of employees in a minimum amount of $5,000,000, endorsed for \"Client Coverage\" or \"Joint Payee Coverage\" with Bank of America named as \"Loss Payee, As Their Interest May Appear\".\n\nAdditionally, Bank of America must be named as an \"Additional Insured\" under Commercial General Liability, Business Automobile Liability, and Excess coverages; policies must be primary and non-contributory; and subrogation must be waived against Bank of America.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4241,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.6428571428571429,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and comprehensively lists all the required insurance coverages, limits, and additional conditions specified in the gold clause."
+   }
+  },
+  {
+   "id": "p0041",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "what insurance coverage are we required to keep under the Biofronteraag supply agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under Section 10.4, each of Supplier and CUTANEA must maintain at its sole cost and expense throughout the Term and for three years following expiration or termination (if on a claims-made basis):\n\n1. Commercial General Liability Insurance from carriers with an A.M. Best rating of A, including Product Recall, Bodily Injury, and Property Damage Insurance, with a combined single limit of not less than $[***] per occurrence and $[***] in the aggregate annually (which may be secured via a combination of primary and excess/umbrella policies).\n2. Product Liability Insurance from carriers with an A.M. Best rating of A, with a combined single limit of not less than $[***] per occurrence and in the aggregate annually.\n\nAdditionally, each party must provide the other with a Certificate of Insurance evidencing coverage naming the other party as an additional insured. Supplier must also use commercially reasonable efforts to cause any subcontractors or agents providing services under the agreement to hold at least these minimum coverages. (Note: Specific monetary limits are redacted as $[***] in the contract text.)",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4355,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly captures all the required insurance coverages, limits, durations, and conditions specified in the gold clause."
+   }
+  },
+  {
+   "id": "p0042",
+   "type": "scoped_answerable",
+   "category": "Insurance",
+   "question": "what insurance do we need to carry under the Netgear distributor agreement",
+   "scope": "resolved",
+   "status": "invalid",
+   "answer": null,
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4267,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "invalid",
+    "abstained": false
+   }
+  },
+  {
+   "id": "p0043",
+   "type": "scoped_answerable",
+   "category": "Minimum Commitment",
+   "question": "any minimum purchase requirements or volume commitments in the Vericelcorp supply agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes, the agreement contains the following purchase requirements and volume commitments:\n\n1. Quarterly Ordering: On a Calendar Quarter basis, Vericel must issue at least one Purchase Order for the number and unit size of each Product specified in the Binding Forecast (and is not limited to one Purchase Order per Calendar Quarter).\n\n2. Annual Minimum Purchase Obligation: Under Section 2.8(c), in each Calendar Year following Vericel's submission of the first Rolling Forecast, Vericel must issue Purchase Orders for at least [***] of the quantities of each Product set forth in the current Calendar Year of the Rolling Forecast (as set forth in the Rolling Forecast submitted immediately prior to the beginning of that Calendar Year).\n\n3. BARDA Orders Treatment: Any Product ordered by BARDA from MediWound is excluded from the minimum purchase obligation under Section 2.8(c). However, if and when commercial obligations under such BARDA Agreements are transferred to Vericel, Vericel becomes responsible for including applicable purchases by BARDA in its Purchase Orders, Binding Orders, and Rolling Forecasts, and those purchases will be included in the Section 2.8(c) minimum purchase obligation.\n\n4. Excess Product Credits: Vericel is entitled to reduce subsequent Purchase Orders and take credits for the amount of excess Product received against the minimum purchase obligation in Section 2.8(c).",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4214,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies the annual minimum purchase obligation of at least [***] of the quantities of each Product set forth in the Rolling Forecast, which is the core volume commitment described in the gold clause."
+   }
+  },
+  {
+   "id": "p0044",
+   "type": "scoped_answerable",
+   "category": "Minimum Commitment",
+   "question": "do we have any minimum purchase or volume commitments in the Gpaq Acquisition service agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Neither HOF Entity nor any of its respective affiliates is subject to any individual minimum purchase requirement (whether in terms of price, quantity, or any other criteria) under the Agreement with respect to the Products & Services. However, the Agreement separately specifies that a minimum of [***] in mutually agreed upon EME financing will be contracted for by the Parties, with a minimum of [***] of such aggregate amount to be contracted for in each of [***] and [***].",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4479,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys the substance of the gold clause, including the specific minimum EME financing commitments."
+   }
+  },
+  {
+   "id": "p0045",
+   "type": "scoped_answerable",
+   "category": "Minimum Commitment",
+   "question": "does the Scansource distributor agreement (no. 1) have any minimum volume or purchase commitments we have to hit?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information about whether there are any minimum volume or purchase commitments.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4231,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0046",
+   "type": "scoped_answerable",
+   "category": "Minimum Commitment",
+   "question": "what are the minimum volume or purchase commitments in the Upjohn manufacturing agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Without limiting Customer's obligations under Section 2.1(e), 2.4(b), 2.4(c), 2.4(d), or 2.4(e)(ii), Customer is not otherwise obligated to purchase any minimum or specific quantity, volume, or dollar amount of Product under any Facility Addendum unless expressly set forth in the applicable Facility Addendum. However, the agreement specifies the following purchase and order commitments:\n\n1. Firm Orders: Customer must order pursuant to a Purchase Order at least the amount of Product set forth in the Firm Order for such Product in the applicable calendar month (and no verbal communications or email are construed as a purchase commitment).\n2. Minimum Order Quantity (MOQ) and Batch Size: For Finished Product, each Purchase Order must be equal to or greater than the Minimum Order Quantity set forth in the applicable Facility Addendum. If a Purchase Order exceeds the MOQ, the excess must be in Increments above the MOQ as specified in the applicable Facility Addendum. \"Minimum Order Quantity\" and \"Increments\" have the meanings specified in the applicable Facility Addendum, which are not included in the provided excerpts.",
+   "citations_valid": 0.6666666666666666,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4361,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The requirement to purchase at least the Exclusive Purchase Requirement of its requirements for each Product SKU in each country during the Exclusivity Period",
+     "The requirement that Purchase Orders for API or Bulk Drug Product must be equal to, or a whole multiple of, the Batch Size"
+    ],
+    "reason": "The answer correctly identifies the Firm Order and Finished Product MOQ requirements, but omits the Exclusive Purchase Requirement and the specific Batch Size rule for API/Bulk Drug Products."
+   }
+  },
+  {
+   "id": "p0047",
+   "type": "scoped_answerable",
+   "category": "Minimum Commitment",
+   "question": "are there any minimum purchase or volume commitments in the Netgear distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The excerpts specify that Products must be ordered in the minimum and/or standard lot size quantities specified in the Price Schedule (which is not included in the excerpts), and orders for less than minimum or non-standard lot size quantities may be rejected at NETGEAR's discretion. The excerpts do not mention any overall, periodic, or aggregate minimum purchase or volume commitments.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4378,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys all the details from the gold clause, including the requirement to order in minimum/standard lot sizes and NETGEAR's discretion to reject smaller orders."
+   }
+  },
+  {
+   "id": "p0048",
+   "type": "scoped_answerable",
+   "category": "Minimum Commitment",
+   "question": "does the Vaxcyte supply agreement have any minimum purchase or volume requirements?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information on whether the agreement includes any minimum purchase or volume requirements.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4309,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0049",
+   "type": "scoped_answerable",
+   "category": "Post-Termination Services",
+   "question": "what do both sides need to do for wind-down or transition after the Cardlytics maintenance agreement 1 is terminated?",
+   "scope": "clarify",
+   "status": null,
+   "answer": null,
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 0,
+   "chars": 0,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": null,
+    "abstained": false
+   }
+  },
+  {
+   "id": "p0050",
+   "type": "scoped_answerable",
+   "category": "Post-Termination Services",
+   "question": "what are the post termination wind down and transition duties for the Staar Surgical distributor agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Upon expiration or termination of the agreement, the following post-termination and transition duties and effects apply based on the excerpts:\n\n1. Transfer of licenses/permits: Distributor must transfer to STAAR (or its nominee) all right and title to all sponsorships or import licenses or permits governing the importation and resale of the Products into the Territory.\n2. Orders fulfillment: Distributor orders received and accepted by STAAR prior to the effective date of termination must be fulfilled in accordance with their terms.\n3. Return of property: All property belonging to one party but in the custody of the other must be returned.\n4. Traceability records: For at least ten (10) years following the term, Distributor must maintain records allowing traceability of individual serial/lot numbers to customers for all sales of the Products, and upon STAAR's request, supply STAAR with a report of the information in those records.\n5. Proprietary rights: Distributor must not at any time after termination assert or claim any interest in, or take any action that may adversely affect the validity or enforceability of, any trademark, trade name, trade secret, copyright, or other proprietary right owned by or licensed to Company.\n6. Payments: Distributor remains obligated to pay STAAR all amounts due under the agreement.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4191,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "STAAR's option to repurchase current and resalable Products in Distributor's inventory at eighty percent (80%) of the original net purchase price",
+     "Distributor's duty to cease all display, advertising, and use of STAAR trade names, trademarks, logos, and designations (except on Products remaining in possession)"
+    ],
+    "reason": "The answer covers several post-termination duties but omits STAAR's inventory repurchase option and the distributor's obligation to cease using STAAR's trademarks and trade names."
+   }
+  },
+  {
+   "id": "p0051",
+   "type": "scoped_answerable",
+   "category": "Post-Termination Services",
+   "question": "what are the wind down and transition obligations once the Atn International maintenance agreement terminates?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information regarding wind down or transition obligations upon termination of the agreement.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4310,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0052",
+   "type": "scoped_answerable",
+   "category": "Post-Termination Services",
+   "question": "what do both sides have to do for transition or wind down once the Ofgbancorp outsourcing agreement terminates?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Following expiration or early termination, the parties have the following transition and wind-down obligations:\n\n1. Metavante must provide to Customer the Customer Data in the format in which it exists on Metavante's systems (the \"Data Tapes\"), in accordance with Metavante's then-current standard prices for the delivery media.\n2. Metavante must assist Customer in developing a plan to transition all Services then being performed by Metavante to Customer or Customer's designee, on a reasonable schedule developed jointly by Metavante and Customer.\n3. Customer must maintain a settlement account for at least 120 days following the Effective Date of Termination, which Metavante may charge to settle trailing activity accrued prior to the Effective Date of Termination (including chargebacks of transactions authorized prior to that date).",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4211,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "Metavante's obligation to provide all necessary assistance to facilitate the orderly transition of Services ('Termination Assistance') at Customer's expense",
+     "Metavante's obligation to maintain claims-made insurance or purchase 'tail' coverage for at least four (4) years beyond the expiration or termination of the agreement"
+    ],
+    "reason": "The answer correctly identifies the joint transition planning obligation, but omits the general obligation to provide Termination Assistance at Customer's expense and the post-termination insurance requirements."
+   }
+  },
+  {
+   "id": "p0053",
+   "type": "scoped_answerable",
+   "category": "Post-Termination Services",
+   "question": "what are the wind down or transition duties once the Precheck Health Services distributor agreement ends",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "In the event of termination, the Distributor is entitled to receive all orders accepted by the Principal prior to the date of termination and may sell the ordered Products in the Territory, with payment to be made upon shipment. Additionally, neither party, their heirs nor successors shall issue any challenge whatsoever to contest the termination. The excerpts do not specify any other wind-down or transition duties.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4275,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys the substance of the gold clause regarding the distributor's right to receive and sell accepted orders upon termination, and the extra details provided do not contradict the gold clause."
+   }
+  },
+  {
+   "id": "p0054",
+   "type": "scoped_answerable",
+   "category": "Post-Termination Services",
+   "question": "Upjohn manufacturing supply agreement what are the post termination transition and wind down duties",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The provided excerpts specify the following post-termination transition, wind-down, and surviving duties:\n\n1. Business Continuity Inventory: Manufacturer must provide Customer with \"sufficient inventory of such terminated Product to ensure business continuity according to then-current terms and pricing (subject to Section 3) until the earlier of: (i) Customer's identification of, and securing of Regulatory Approval for,\" (the remaining conditions are cut off in the excerpt).\n\n2. Transitional Support: Manufacturer's obligations under Section 2.10 (Transitional Support) survive termination or expiration \"to the extent Technical Support has been requested prior to, or within ninety (90) days following, the effective date of termination or expiration\" (the full text of Section 2.10 is not in the excerpts).\n\n3. Unused Materials / Stock Exhaustion: If terminated by Customer under Section 7.7 or by Manufacturer under Section 7.3, 7.4, 7.5, or 7.6, Customer must purchase at cost all Product Materials purchased per Purchase Orders and in reasonable reliance upon Customer's Forecast, \"provided that Manufacturer uses its reasonable commercial efforts to exhaust existing stocks of such Product Materials prior to the date of termination.\" If terminated or expired for any other reason, Customer has no obligation to purchase any Product Materials.\n\n4. Return of Materials, Tools and Equipment: Section 7.10 (Return of Materials, Tools and Equipment) expressly survives termination or expiration, though its detailed duties are not set out in the excerpts.\n\n5. Record Retention: Manufacturer must maintain Records for the later of \"(x) three (3) years after the expiration or termination of this Agreement or the applicable Facility Addendum, (y) the expiration of the statute of limitation for the Tax period applicable to such Records, or (z) for such period as otherwise may be required by applicable Law.\"",
+   "citations_valid": 0.8333333333333334,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4198,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.9,
+    "qualifier_recall": 0.5,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The duty of the Manufacturer to use commercially reasonable efforts to assign material contracts, licenses, permits, and other documents upon request within 90 days of termination/expiration.",
+     "The option for the Customer to purchase work in process and/or Product Materials within 90 days of expiration or termination by the Customer under Sections 7.3, 7.4, 7.5, or 7.6.",
+     "The provisions regarding the disposal or destruction of quarantined Product at expiration or termination.",
+     "The transition support duties in the event of a Facility Disposition (notifying Customer and providing Technical Support for up to 2 years to transfer production)."
+    ],
+    "reason": "The answer correctly identifies some post-termination duties (business continuity inventory and purchase of materials under certain terminations) but leaves out other material duties such as contract assignments, the option to purchase work in process, disposal of quarantined products, and transition support during a facility disposition."
+   }
+  },
+  {
+   "id": "p0055",
+   "type": "scoped_answerable",
+   "category": "Warranty Duration",
+   "question": "how long is the warranty period for the Gentech distributor agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information specifying the duration of the warranty period.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4418,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0056",
+   "type": "scoped_answerable",
+   "category": "Warranty Duration",
+   "question": "whats the warranty duration on the Netgear distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The warranty period is not a single fixed duration across all products; instead, it is specified in the Price List in effect on the date NETGEAR receives Distributor's order (regardless of any extended warranty Distributor provides to customers). NETGEAR may change the warranty period for a specific Product for orders placed after the effective date of the change, provided that the minimum warranty period for all Products is ninety days, except for Products specifically identified in the Price List as provided \"AS IS\" with no warranties. For Hardware, the warranty period begins on the date of purchase by the end user. The Price List itself is not provided in the excerpts.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4452,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and comprehensively conveys the substance of the gold clause, including the variable nature of the warranty, the minimum 90-day period, and the start date."
+   }
+  },
+  {
+   "id": "p0057",
+   "type": "scoped_answerable",
+   "category": "Warranty Duration",
+   "question": "how long is the warranty period in the Zounds Hearing manufacturing design marketing agreement?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not state how long the warranty period is.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4325,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0058",
+   "type": "scoped_answerable",
+   "category": "Warranty Duration",
+   "question": "whats the warranty period length in the Limeenergyco distributor agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Company warrants that Products sold under the Agreement shall be free from defects in design, materials, and workmanship for a period of twenty-four (24) months after delivery to Distributor's end-user. Additionally, the excerpts note that the Company has no obligation with respect to Products after 365 days following delivery to Distributor (except as provided in the Agreement), and provide for procedures if damages or defects are discovered by Distributor within 365 days of satisfactory installation at Distributor's or a subdistributor's customer.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4418,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.5,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately identifies the 24-month warranty period after delivery to the end-user, as well as the 365-day periods following delivery to the distributor and installation."
+   }
+  },
+  {
+   "id": "p0059",
+   "type": "scoped_answerable",
+   "category": "Warranty Duration",
+   "question": "warranty duration for Cardlytics maintenance agreement (no. 1)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, \"Warranty Period\" is defined as the time period specified in each Product License Schedule, commencing on the Acceptance Date of the applicable Software component as extended pursuant to the Section entitled \"Acceptance.\" Additionally, if the Software is not Operative at the expiration of the initial Warranty Period, the Warranty Period is extended until Supplier makes the Software Operative. The excerpts do not contain Product License Schedule (no. 1) or the specific duration specified therein.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4192,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The warranty continues after the initial Warranty Period for so long as Bank of America has contracted Supplier to provide Maintenance Services."
+    ],
+    "reason": "The answer correctly identifies the extension condition if the software is not operative, but misses the key duration aspect that the warranty continues for as long as Bank of America has contracted the Supplier to provide Maintenance Services."
+   }
+  },
+  {
+   "id": "p0060",
+   "type": "scoped_answerable",
+   "category": "Warranty Duration",
+   "question": "how long does warranty coverage last under the Sonos manufacturing agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, the standard Warranty Period lasts for a period of [*] after the Manufacturing Date. Additionally, if requested by Sonos, IAC agrees to provide extended warranty coverage, [*], with costs mutually agreed in writing on an individual Product basis in the revised Statement of Work. The specific durations are redacted as [*] in the excerpts.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4203,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "RMA and repair services for a minimum of [*] from the date on which Sonos discontinues the sale of any Product"
+    ],
+    "reason": "The answer correctly identifies the standard warranty period of [*] after the Manufacturing Date, but omits the specific duration for RMA and repair services (minimum of [*] after product discontinuation)."
+   }
+  },
+  {
+   "id": "p0061",
+   "type": "scoped_answerable",
+   "category": "Notice Period To Terminate Renewal",
+   "question": "how much advance notice do we have to give to cancel auto renewal on the Smart Rx Systems distributor agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "To prevent automatic extension, either party must provide written notice of its intention not to renew the Agreement \"within 180 days prior to any Renewal Term\".",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4447,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.3333333333333333,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly states the notice period required to prevent automatic renewal as specified in the gold clause."
+   }
+  },
+  {
+   "id": "p0062",
+   "type": "scoped_answerable",
+   "category": "Notice Period To Terminate Renewal",
+   "question": "Kitov Pharma manufacturing agreement notice period to prevent auto renewal",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided contract excerpts do not contain the notice period required to prevent automatic renewal of the agreement.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4241,
+   "retrieval_hit": false,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0063",
+   "type": "scoped_answerable",
+   "category": "Notice Period To Terminate Renewal",
+   "question": "how far in advance do we have to give notice to not renew the Sonos manufacturing contract",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Written notice of non-renewal must be received no later than six (6) months prior to the expiration of the then current term.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4389,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately states that written notice of non-renewal must be received no later than six months prior to the expiration of the current term, which perfectly matches the gold clause."
+   }
+  },
+  {
+   "id": "p0064",
+   "type": "scoped_answerable",
+   "category": "Notice Period To Terminate Renewal",
+   "question": "how much advance notice to cancel XACCT Technologies support and maintenance agreement auto renewal?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "To prevent automatic renewal, Licensee must give written notice to XACCT of its intention not to renew thirty (30) days prior to the anniversary of the Effective Date. Additionally, XACCT has the right not to renew the Agreement with respect to any Product by providing written notice at least sixty (60) days prior to the termination of Support Services for such Product, provided XACCT no longer generally provides Support Services for that Product or no longer provides the specific Support Services previously offered.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4338,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies the requirement of thirty (30) days' prior written notice before the anniversary of the Effective Date to prevent automatic renewal."
+   }
+  },
+  {
+   "id": "p0065",
+   "type": "scoped_answerable",
+   "category": "Notice Period To Terminate Renewal",
+   "question": "how far in advance do we have to give notice if we don't want the Zounds Hearing manufacturing design marketing agreement to auto renew?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "To prevent the agreement from automatically renewing for successive one-year terms, a party must provide notification of termination with at least sixty (60) days written notice.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4417,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies the requirement of at least sixty (60) days written notice to prevent the agreement from automatically renewing."
+   }
+  },
+  {
+   "id": "p0066",
+   "type": "scoped_answerable",
+   "category": "Notice Period To Terminate Renewal",
+   "question": "how far in advance do we have to give notice so the Ferroglobe outsourcing agreement doesn't auto-renew?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The Agreement is cancellable at any time by any of the parties before the expiry date of the Agreement or any of its renewals upon three months prior written notice.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4261,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys the substance of the gold clause, stating that three months prior written notice is required to cancel the agreement before its expiry or renewal."
+   }
+  },
+  {
+   "id": "p0067",
+   "type": "scoped_answerable",
+   "category": "Exclusivity",
+   "question": "is there any exclusivity in the Netgear distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Regarding appointment as distributor, during the initial one (1) year term of the Agreement, Distributor is the only distributor appointed by NETGEAR in the Territory, subject to Distributor conducting mutually agreed marketing activities described in the Marketing Plan (Exhibit 4). However, this exclusivity is subject to specific terms and exceptions:\n\n1. If Distributor fails to perform the activities in the Marketing plan in [*], NETGEAR may appoint additional distributors in the Territory, and the provisions appointing Distributor as the only NETGEAR distributor shall be deemed deleted.\n2. NETGEAR reserves the right to sell or license Products in the Territory to customers other than distributors, such as (but not limited to) resellers procuring Products at centralized locations for resale to end-use customers solely through their wholly or majority-owned retail outlets.\n3. Following the initial one (1) year term, for any extension or renewal term, Distributor's appointment is non-exclusive and NETGEAR may appoint other distributors in the Territory at its sole discretion.\n\nIn addition, the trademark right granted to Distributor is non-exclusive, while Bay Networks is designated as the exclusive owner of the Trademarks.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4238,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies that the Distributor is the only distributor appointed in the Territory, subject to conducting the mutually agreed marketing activities in Exhibit 4, which matches the substance of the gold clause."
+   }
+  },
+  {
+   "id": "p0068",
+   "type": "scoped_answerable",
+   "category": "Exclusivity",
+   "question": "are there any exclusivity terms in the Staar Surgical distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Under Section 1.3, \"[s]ubject to Section 8.3, Distributor's right to market, distribute and sell the Products in the Territory shall be exclusive\" (Section 8.3 is not provided in the excerpts). Additionally, under Section 1.2, Distributor is subject to exclusivity restrictions requiring it to \"(a) procure the Products solely from STAAR (or its affiliates) and not (b) procure, manufacture, market or sell in the Territory any implantable medical devices that compete directly or indirectly with the Products, during the term of this Agreement.\" In contrast, Distributor's license to use STAAR's trademarks, trade name, and logos is expressly \"nonexclusive.\"",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4246,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies both exclusivity terms mentioned in the gold clause, including the distributor's exclusive right to market/sell the products and the requirement to procure products solely from STAAR."
+   }
+  },
+  {
+   "id": "p0069",
+   "type": "scoped_answerable",
+   "category": "Exclusivity",
+   "question": "is the distributor agreement with Smart Rx Systems exclusive in any way?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. The agreement provides for exclusivity as follows:\n- The Company appoints the Distributor as its \"exclusive Distributor for the State of Texas\".\n- \"Territory\" is defined as \"Exclusivity for the state of Texas, USA, and Exclusive Distribution opportunities in all other states (with either the Company or Distributor), except the state of Florida.\"\n\nIn contrast, the intellectual property license granted to the Distributor is explicitly \"non-exclusive\".",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4289,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 0.5,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately identifies that the agreement is exclusive for the State of Texas and details the exclusivity conditions regarding other states, excluding Florida, which aligns perfectly with the gold clause."
+   }
+  },
+  {
+   "id": "p0070",
+   "type": "scoped_answerable",
+   "category": "Exclusivity",
+   "question": "any exclusivity obligations in the Limeenergyco distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement contains the following exclusivity provisions:\n- Exclusive Appointment and Right: The Company appoints Distributor as its exclusive distributor of Products within the Market and grants Distributor the exclusive right to sell and distribute Products within the Market, subject to the terms and conditions of the Agreement.\n- Sales in Other Markets: If customers are in the market of another exclusive distributor of the Products, those customers are required to purchase products from the applicable exclusive distributor in that market; otherwise, Distributor is free to sell to its customers in any market that does not have another exclusive distributor.\n- Maintenance of Exclusivity: In order to maintain the exclusive rights to sell, if Distributor fails to purchase the minimum number of units in any year, Distributor's exclusive rights to sell and distribute the Product in the Market may be reevaluated at Company's sole option.\n- Option for Other Products: Should Company introduce other products or devices (as contemplated by recital paragraph \"A\"), Distributor has the option to become Company's exclusive distributor of such other products or devices within the Market by serving written notice within thirty (30) days of Company informing Distributor in writing of its intention.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4229,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The obligation that the Distributor shall not order or purchase Products from any source other than the Company."
+    ],
+    "reason": "The answer correctly identifies the exclusive appointment of the distributor but fails to mention the distributor's obligation not to purchase products from any source other than the Company."
+   }
+  },
+  {
+   "id": "p0071",
+   "type": "scoped_answerable",
+   "category": "Exclusivity",
+   "question": "any exclusivity terms in the Innerscope Hearing Technologies distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement includes the following exclusivity and related terms:\n\n1. Exclusive Distribution License: Erchonia grants Distributor the exclusive, non-transferable right and license to promote, distribute, and sell the Products identified in Exhibit A to the type of customer specified in Exhibit B and only within the Territory specified in Exhibit B. Distributor must only distribute or sell to customers who are licensed health care professionals meeting the other requirements in Exhibit B (neither Exhibit A nor Exhibit B is included in the excerpts).\n\n2. Restriction on Competing Products: During the term of the agreement, Distributor may not market, sell, advertise, or promote the sale or use of any product or device that is competitive with or substantially similar to the Products without the prior express written consent of Erchonia, nor assist any third party in doing so.\n\n3. Exclusive Property in Trademarks: All trademarks, service marks, trade names, and trade dress used by Erchonia in connection with the license are and remain the exclusive property of Erchonia.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4360,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys the substance of the gold clause, including the exclusive, non-transferable right to promote, distribute, and sell the products to specified customers within the specified territory."
+   }
+  },
+  {
+   "id": "p0072",
+   "type": "scoped_answerable",
+   "category": "Exclusivity",
+   "question": "is there anything about exclusivity in the Biofronteraag supply agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Under the agreement, Supplier agrees to Manufacture (directly or through a designee) and supply the Product to CUTANEA on a non-exclusive basis, but exclusive for supply of the Product in the United States of America including Puerto Rico and the U.S. Virgin Islands. In turn, CUTANEA agrees to purchase all of its requirements of the Products exclusively from Supplier. Additionally, the agreement notes that under a referenced March 10, 2014 License and Supply Agreement (LSA), Ferrer granted Medimetriks exclusive commercialization and distribution rights to the Product throughout the Territory.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4277,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and completely conveys the exclusivity terms for both the Supplier and CUTANEA as specified in the gold clause."
+   }
+  },
+  {
+   "id": "p0073",
+   "type": "scoped_answerable",
+   "category": "Change Of Control",
+   "question": "Ofgbancorp outsourcing agreement what happens if a party has a change of control",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The excerpts address only a Change in Control with respect to Customer (they do not state what happens if Metavante experiences a change of control). If a Change in Control occurs with respect to Customer, Metavante agrees to continue to provide Services under the Agreement, provided that: (a) Metavante's obligation to provide Services is limited to the Entities comprising the Customer prior to the Change in Control, and (b) Metavante's obligation to provide Services is limited in any and all circumstances to the number of accounts processed in the three (3) -month period prior to such Change in Control occurring, plus twenty-five percent (25%).",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4424,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly conveys the substance of the gold clause, including all conditions and limitations regarding a Change in Control of the Customer."
+   }
+  },
+  {
+   "id": "p0074",
+   "type": "scoped_answerable",
+   "category": "Change Of Control",
+   "question": "what does the Vaxcyte supply agreement say happens if either party has a change of control?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the Supply Agreement:\n\n1. If Sutro undergoes a Change of Control (or permits any third party to acquire Extract directly from an Alternate Supplier established under the Transfer Addendum), SutroVax thereafter has the right to establish a supply agreement with and obtain supply of Extract directly from such Alternate Supplier.\n\n2. In connection with a Party seeking injunctive relief for a breach or threatened breach, a Party's waiver of the other Party's requirement to post a bond expires on the Change of Control of the other Party.\n\nAdditionally, in the event that a Party is acquired, the acquiring Party must agree in writing to abide by the terms of the Supply Agreement. The excerpts do not specify any other consequences for a Change of Control of SutroVax.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4303,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys the substance of the gold clause, stating that if Sutro undergoes a Change of Control, SutroVax has the right to establish a supply agreement with and obtain supply of Extract directly from the Alternate Supplier."
+   }
+  },
+  {
+   "id": "p0075",
+   "type": "scoped_answerable",
+   "category": "Change Of Control",
+   "question": "what does the Dynamexinc transportation services agreement say happens if a party has a change of control",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, if a change in control occurs:\n\n1. In the event of a change in control of a Party, the other Party has the right to terminate the Agreement upon written prior notice.\n2. The Party whose control has changed is prohibited from entering into an agreement with any other Party to provide services similar to those provided in the Agreement, or providing its services similar to those provided for in the Agreement without an agreement, for a period of twelve (12) months from the effective date of termination.\n3. In addition, Dynamex's permission to continue providing same-day service to Alltours customers (capped at revenue not exceeding $5,000.00 per month) is conditioned on there being no direct or indirect change in control in Alltours.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4422,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.5,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys all the terms of the gold clause, including the right to terminate upon written notice and the 12-month non-compete restriction."
+   }
+  },
+  {
+   "id": "p0076",
+   "type": "scoped_answerable",
+   "category": "Change Of Control",
+   "question": "what happens if either party has a change of control under the Verticalnetinc maintenance and support agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under Section 11.9 of the agreement, a change in Control of a party\u2014including, without limitation, by merger, consolidation, or sale or other transfer of equity interests\u2014is not considered an assignment for the purposes of Section 11.9 (and therefore does not trigger the requirement for the other party's prior written consent). The provided excerpts do not specify any other consequences or provisions concerning a change of control.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4386,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately states that a change of control is not considered an assignment under Section 11.9 of the agreement."
+   }
+  },
+  {
+   "id": "p0077",
+   "type": "scoped_answerable",
+   "category": "Change Of Control",
+   "question": "what happens if there's a change of control under the Zounds Hearing manufacturing design marketing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "In the event of a Change of Control, the Agreement immediately terminates (with respect to the Manufacturer, a Change of Control occurs unless Subcontractor expressly consents to it in writing). Additionally, if the Agreement terminates for any reason or no reason, all licenses of Subcontractor's Intellectual Property granted to Manufacturer immediately terminate, and Manufacturer must immediately cease use of all of Subcontractor's Intellectual Property.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4278,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys that the agreement immediately terminates upon a Change of Control and correctly includes the definition/exception regarding the Subcontractor's written consent."
+   }
+  },
+  {
+   "id": "p0078",
+   "type": "scoped_answerable",
+   "category": "Change Of Control",
+   "question": "What are the consequences if either side has a change in control under the West Pharmaceutical Services supply agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, if a party becomes aware that it will or may undergo a Change of Control (\"Affected Party\") within the following three (3) Months, the consequences are:\n1. Notice and Information: To the extent permitted by law, the Affected Party must notify the other party without delay and provide sufficient information to allow the other party to reasonably assess the impact of the Change of Control on it and/or its Affiliates, on the Affected Party's creditworthiness, and on the Affected Party's ability to perform its obligations.\n2. Optional Termination: If the other party concludes in its sole discretion that the Change of Control (if implemented) may result in it and/or its Affiliates being subjected to any fact, matter, event, circumstance, condition, or change that materially and adversely affects (or could reasonably be expected to materially and adversely affect), individually or in aggregate, the business (note: additional conditions are cut off in the excerpts), the other party may (but is not obliged to) terminate the Agreement forthwith upon notice to the Affected Party.\n3. Accrued Rights: Such termination is without prejudice to the rights and obligations of the parties that have accrued up to and including the date of termination.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4250,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.25,
+    "qualifier_recall": 0.3333333333333333,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The consequences of a 'Change in Circumstances' (which is a change in control specifically affecting the Buyer), under which the Seller has the right to terminate the agreement and accelerate all amounts due, modify payment terms, and/or require advance payment for shipments."
+    ],
+    "reason": "The answer correctly details the consequences of a 'Change of Control' affecting either party, but it omits the consequences of a 'Change in Circumstances' (a lower-threshold change in control specifically affecting the Buyer) which allows the Seller to modify payment terms or require advance payments."
+   }
+  },
+  {
+   "id": "p0079",
+   "type": "scoped_answerable",
+   "category": "Uncapped Liability",
+   "question": "are there any uncapped liabilities in the Staar Surgical distributor agreement?",
+   "scope": "resolved",
+   "status": "invalid",
+   "answer": null,
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4376,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "invalid",
+    "abstained": false
+   }
+  },
+  {
+   "id": "p0080",
+   "type": "scoped_answerable",
+   "category": "Uncapped Liability",
+   "question": "any liabilities that aren't capped in the Accurayinc distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under Section 11 of the agreement, the aggregate liability cap does not affect Section 10 or the parties' obligations under the Confidentiality Agreement, and expressly excludes any liability: (i) relating to any breach associated with the unauthorized use of Intellectual Property; (ii) arising from the intentional breach or willful misconduct of a party; or (iii) arising from the non-compliance with any mandatory applicable law or regulation. In addition, any limitation of liability for defects is void insofar as Accuray has intentionally failed to disclose such defect.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4480,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately lists all the liabilities that are excluded from the liability cap according to the gold clause, including Section 10, the Confidentiality Agreement, unauthorized use of IP, intentional breach/willful misconduct, and non-compliance with mandatory applicable law."
+   }
+  },
+  {
+   "id": "p0081",
+   "type": "scoped_answerable",
+   "category": "Uncapped Liability",
+   "question": "what liabilities aren't capped under the Sonos manufacturing agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, the limitation on total liability does not apply to:\n- A violation of Section 3 (Ownership; Grant of Rights: Trademarks Usage);\n- Each party's obligations under Section 11 (Indemnity);\n- A breach of Section 12 (Confidentiality); and\n- Either party's liability for personal injury, death, or damage to tangible property.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4222,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly captures all the exceptions to the liability cap listed in the gold clause."
+   }
+  },
+  {
+   "id": "p0082",
+   "type": "scoped_answerable",
+   "category": "Uncapped Liability",
+   "question": "are any liabilities uncapped in the Vaxcyte supply agreement",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information specifying whether any liabilities are uncapped under the Supply Agreement.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4306,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0083",
+   "type": "scoped_answerable",
+   "category": "Uncapped Liability",
+   "question": "any uncapped liabilities in the Atn International maintenance agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, none of the limitations of liability (including any limitations regarding types of or amounts of damages or liabilities) contained anywhere in the agreement apply to Vendor's obligations under the section immediately preceding Section 3.18 (Insurance). The excerpts do not include the heading or section number of that section, nor do they contain the general limitation of liability clause, so they do not show whether any other liabilities are uncapped.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4176,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "Exceptions to the exclusion of special, consequential, incidental, or punitive damages, which include indemnification obligations under Section 3.15 and Section 3.17, breach of confidentiality obligations, and Third Party Losses resulting from violations of applicable Law."
+    ],
+    "reason": "The answer correctly identifies that limitations of liability do not apply to Vendor's obligations under 'this section', but it fails to mention the exceptions to the exclusion of special, consequential, incidental, or punitive damages listed in the second paragraph of the gold clause."
+   }
+  },
+  {
+   "id": "p0084",
+   "type": "scoped_answerable",
+   "category": "Uncapped Liability",
+   "question": "does the Scansource distributor agreement (no. 1) have any uncapped liabilities?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Section 22.0 (Limitation of Liability) expressly excepts from its liability caps:\n1. \"LIABILITY ARISING OUT OF DISTRIBUTOR'S BREACH OF SECTION 9 (PROPRIETARY RIGHTS AND SOFTWARE LICENSING) OR EXHIBIT C (SOFTWARE LICENSE AGREEMENT)\"; and\n2. \"AMOUNTS DUE FOR PRODUCTS AND SERVICES PURCHASED WITH RESPECT TO THE PAYMENT OF WHICH NO BONA FIDE DISPUTE EXISTS\".",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4465,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "qualifier_recall": 0.3333333333333333,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately identifies the exceptions to the liability cap as specified in the gold clause."
+   }
+  },
+  {
+   "id": "p0085",
+   "type": "scoped_answerable",
+   "category": "Non-Compete",
+   "question": "is there a non compete in the Dynamexinc transportation services agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Under section \"42.0 NON-COMPETITION\", the agreement includes the following post-termination non-compete restrictions (note that paragraphs 17 and 19.2 are not included in the excerpts):\n\n1. If the agreement is terminated pursuant to paragraph 17, the Party in default shall not enter into an agreement with any other Party to provide services similar to those provided herein or provide its services similar to those provided for herein without an agreement, for a period of six (6) months from the effective date of termination.\n2. Under clause 42.2, if the agreement is terminated pursuant to paragraph 19.2, the Party whose control has changed shall not enter into an agreement with any other Party to provide services similar to those provided herein or provide its services similar to those provided for herein without an agreement, for a period of twelve (12) months from the effective date of termination.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4331,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately identifies the non-compete restrictions, including the specific conditions and timeframes (6 months and 12 months) mentioned in the gold clause."
+   }
+  },
+  {
+   "id": "p0086",
+   "type": "scoped_answerable",
+   "category": "Non-Compete",
+   "question": "is there a non compete in the Fuse Medical distributor agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The provided excerpts contain a competition restriction providing that the Distributor may not \"act as the agent or the buying agent, for any person for any goods which are competitive with the Product\". The excerpts do not contain a broader standalone non-compete clause or indicate whether any other non-compete provisions exist in the rest of the agreement.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4378,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately identifies the specific non-compete restriction mentioned in the gold clause."
+   }
+  },
+  {
+   "id": "p0087",
+   "type": "scoped_answerable",
+   "category": "Non-Compete",
+   "question": "is there any non compete clause in the Innerscope Hearing Technologies distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Under the \"Restriction on Promotion of Competing Products\" clause, during the term of the agreement, the Distributor is prohibited from marketing, selling, advertising, or promoting the sale or use of any product or device that is competitive with or substantially similar to the Products without the prior express written consent of Erchonia, and may not assist any third party in doing so.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4354,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and completely conveys the substance of the gold clause, including the restriction, the duration, and the parties involved."
+   }
+  },
+  {
+   "id": "p0088",
+   "type": "scoped_answerable",
+   "category": "Non-Compete",
+   "question": "any non compete restrictions on either side in the Imine distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes, there is a restriction on the Distributor, but the excerpts do not contain any non-compete restrictions on JRVS (iMine Corporation).\n\nUnder Section 3.3 (Conflict of Interest), the Distributor is prohibited, during the term of the Agreement, from directly or indirectly marketing, selling, distributing, or soliciting orders within the Territory for any products competitive with the iMine Products, unless JRVS provides prior written consent based on full disclosure of material facts by the Distributor. Any such marketing, sale, distribution, or solicitation of competitive products is deemed a material breach.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4384,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and completely conveys the non-compete restriction on the Distributor as described in the gold clause, including the exception for written consent."
+   }
+  },
+  {
+   "id": "p0089",
+   "type": "scoped_answerable",
+   "category": "Non-Compete",
+   "question": "is there any non compete restriction in the Wppplc service agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. The agreement contains non-compete restrictions, including provisions restricting being interested or concerned in any Competing Business and/or Target Business Entity; acquiring a substantial or controlling interest (within or in relation to the Restricted Territory) in any Competing Business, Target Business Entity, or Person owning/controlling them; providing or agreeing to provide products or services that are the same as or materially similar to any Restricted Business to any Client or Prospect in competition with the Company or any Relevant Group Company, or in respect of any Competitor Account; and enticing away custom to provide such competitive products or services.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4196,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies that there are non-compete restrictions and accurately summarizes several key provisions from the gold clause, including restrictions on competing businesses, acquiring interests, and soliciting clients."
+   }
+  },
+  {
+   "id": "p0090",
+   "type": "scoped_answerable",
+   "category": "Non-Compete",
+   "question": "is there any non-compete restriction in the Scoutcaminc services agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Under Section 8 of the agreement, during the term of the Agreement and for a period of two (2) years after expiration or termination for any reason, Maimon agrees not to: (a) compete with the business of the Company, whether individually or through any entity, or to use (or permit the use of) any Confidential Information, directly or indirectly, for the purpose of competing with the business of the Company. Additionally, during the term of the Agreement, Maimon agrees not to accept work or enter into a contract or accept an obligation inconsistent or incompatible with his obligations under the Agreement or with the scope of services to be rendered for the Company.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4348,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and completely conveys the non-compete restrictions detailed in the gold clause, including the two-year post-termination period."
+   }
+  },
+  {
+   "id": "p0091",
+   "type": "scoped_answerable",
+   "category": "Ip Ownership Assignment",
+   "question": "who gets to own the IP developed under the Atn International maintenance agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "AT&T is the exclusive owner of all right, title, and interest in and to all \"Paid-For Development,\" including, without limitation, all Intellectual Property Rights therein and thereto. Vendor assigns (and shall assign or have assigned) to AT&T all Intellectual Property Rights in and to Paid-For Development, which is defined as any and all Items to the extent produced or developed by or on behalf of Vendor or its employees, agents, or direct or indirect contractors or suppliers (whether completed or in-progress). Furthermore, Vendor must secure all Intellectual Property Rights in any Paid-For Development from each employee, agent, Subcontractor, or sub-contractor who has or will have rights in it.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4465,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies AT&T as the exclusive owner of the intellectual property rights in all Paid-For Development and mentions the vendor's obligation to assign these rights to AT&T."
+   }
+  },
+  {
+   "id": "p0092",
+   "type": "scoped_answerable",
+   "category": "Ip Ownership Assignment",
+   "question": "who owns any IP created under the Sonos manufacturing agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Ownership of intellectual property under the agreement depends on the nature of the property:\n\n- Sonos Property: Sonos owns and retains all right, title, and interest in and to Sonos Property. Except for preexisting IAC Property and third-party Intellectual Property, IAC irrevocably assigns (and causes its Affiliates and Subcontractors to assign) to Sonos all worldwide right, title, and interest in and to Sonos Property arising through performance of obligations under the Agreement, whether developed solely by Sonos or jointly with IAC, an IAC Affiliate, or an IAC Subcontractor.\n- Product Customizations: Any Product Customizations made by IAC or an IAC Subcontractor are on a \"work for hire\" basis to the maximum extent permissible under applicable law, and all Intellectual Property Rights therein are owned solely by Sonos.\n- Subcontractor creations: IAC must secure, and transfers and assigns, any and all Intellectual Property Rights pertaining to Sonos Products created by an IAC Subcontractor.\n- IAC Property: IAC owns and retains all right, title, and interest in and to IAC Property.\n\n(Note: The full definitions of \"Sonos Property\" and \"IAC Property\" are not fully set forth in the provided excerpts.)",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4261,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and comprehensively covers all the IP ownership rules described in the gold clause, including Product Customizations, Sonos Property, and Subcontractor creations."
+   }
+  },
+  {
+   "id": "p0093",
+   "type": "scoped_answerable",
+   "category": "Ip Ownership Assignment",
+   "question": "under the Upjohn manufacturing / supply agreement who ends up owning the IP that gets developed?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Ownership of developed intellectual property (\"Improvements\" and \"Developments\") is divided based on whether it is classified as Customer-Owned or Manufacturer-Owned:\n\n- Customer owns all rights, title, and interest in and to \"Customer-Owned Improvements and Developments\" as its exclusive property, and Manufacturer irrevocably transfers and assigns all rights, title, and interest (including existing or prospective Intellectual Property rights in any country) to Customer.\n- Manufacturer owns all rights, title, and interest in and to \"Manufacturer-Owned Improvements and Developments\" as its exclusive property, and Customer irrevocably transfers and assigns all rights, title, and interest (including existing or prospective Intellectual Property rights in any country) to Manufacturer.\n\nThe provided excerpts do not contain the specific definitions or criteria that determine which Improvements and Developments are classified as Customer-Owned versus Manufacturer-Owned.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4274,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The specific definitions/criteria for what constitutes Customer-Owned Improvements and Developments (those specific to and solely relating to the manufacturing, processing, or packaging of Products) and Manufacturer-Owned Improvements and Developments (other improvements made by or on behalf of Manufacturer)."
+    ],
+    "reason": "The answer correctly identifies that ownership is split between Customer-Owned and Manufacturer-Owned IP, but incorrectly states that the text does not contain the definitions for these categories, which are explicitly defined in the gold clause."
+   }
+  },
+  {
+   "id": "p0094",
+   "type": "scoped_answerable",
+   "category": "Ip Ownership Assignment",
+   "question": "Abilityinc services agreement who actually owns any IP created under it?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, \"Recipient\" (defined as TELCOSTAR PTE, LTD. and Ability Computer & Software Industries Ltd, each and both of them) owns the created intellectual property:\n\n1. Inventions and Proprietary Rights: Recipient owns, and Provider irrevocably assigns to Recipient, all rights, title, and interest on a worldwide basis (along with all copies and tangible embodiments) in any invention, technique, process, device, discovery, improvement, or know-how (patentable or not) and all other proprietary or industrial rights made or conceived solely or jointly by Provider while working for or on behalf of Recipient that relate to, are suggested by, or result from the Services.\n\n2. Writings and Works of Authorship: All writings or works of authorship (including program codes or documentation) produced or authored by Provider in performing services for Recipient, with associated copyrights, are \"works made for hire\" and the exclusive property of Recipient. To the extent they are not works made for hire by operation of law, the agreement constitutes an irrevocable assignment by Provider to Recipient of ownership and all copyright rights.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4378,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly captures all the details of the gold clause, including the assignment of inventions and works made for hire to the Recipient, and correctly identifies the parties."
+   }
+  },
+  {
+   "id": "p0095",
+   "type": "scoped_answerable",
+   "category": "Ip Ownership Assignment",
+   "question": "Cardlytics maintenance agreement (no. 1) who owns IP that gets developed?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Bank of America owns exclusively all Work Product, and Supplier assigns to Bank of America all right, title, and interest (including all Intellectual Property Rights) in the Work Product, which is deemed \"works made for hire\" to the extent permitted by law. Additionally, Bank of America owns any derivative works, alterations, enhancements, modifications, or improvements to the Software created by Bank of America, its Representatives and Affiliates, or their third-party contractors (subject to Supplier's ownership of the underlying software). Supplier also has no ownership interest in any other software, program, routine, or subroutine developed or acquired by Bank of America interfaced or used with the Software. Pre-existing IP used by Supplier is not deemed Work Product and remains subject to Supplier's/licensors' proprietary rights, with Bank of America receiving a license for Pre-existing IP embedded in Work Product.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4218,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly states that Bank of America exclusively owns all Work Product and developed IP, which aligns perfectly with the gold clause."
+   }
+  },
+  {
+   "id": "p0096",
+   "type": "scoped_answerable",
+   "category": "Ip Ownership Assignment",
+   "question": "who actually owns any IP created under the Innerscope Hearing Technologies distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, intellectual property ownership is vested in Erchonia Corporation as follows:\n- IP in the Products: Ownership of all applicable copyrights, trade secrets, patents, and other intellectual property rights in the Products are and shall at all times remain vested in Erchonia, its licensors, or assigns.\n- Modifications or Improvements: The Distributor must promptly inform Erchonia of any suggested modifications or improvements to the Products and, upon Erchonia's request and expense, execute any documents necessary or appropriate to assign or confirm that all intellectual property rights in any modification or improvement related to the Products are fully vested in Erchonia.\n- Trademarks: All trademarks, service marks, trade names, and trade address used by Erchonia in connection with the granted license are and remain the exclusive property of Erchonia.\n\nThe excerpts do not address ownership of other general IP created under the agreement outside of the Products, their modifications or improvements, and Trademarks.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4211,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys that intellectual property rights in any modifications or improvements are fully vested in Erchonia, matching the gold clause."
+   }
+  },
+  {
+   "id": "p0097",
+   "type": "scoped_answerable",
+   "category": "Revenue/Profit Sharing",
+   "question": "what's the profit split and revenue share breakdown in the Kubient master services agreement (Part2)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under Schedule 1 to Exhibit B, commencing March 1, 2020, revenue is shared between Customer and Kubient based on monthly revenue thresholds by category, with all above-threshold revenue split 50% to Customer and 50% to Kubient:\n\n- Programmatic/Display (Threshold: $ 300,000.00): Below Threshold is 90% Customer / 10% Kubient; Above Threshold is 50% Customer / 50% Kubient.\n- Video (Threshold: $ 30,000.00): Below Threshold is 100% Customer / 0 % Kubient; Above Threshold is 50% Customer / 50% Kubient.\n- Direct Deals (Threshold: Undertone): Below Threshold is 100% Customer / 0 % Kubient; Above Threshold is 50% Customer / 50% Kubient.\n- Native (Threshold: $ 100,000.00): Below Threshold is 100% Customer / 0 % Kubient; Above Threshold is 50% Customer / 50% Kubient.\n- Data/Newsletter (Threshold: $ -): Below Threshold is 0 % Customer / 0 % Kubient; Above Threshold is 50% Customer / 50% Kubient.\n- Podcasts (Threshold: $ -): Below Threshold is 0 % Customer / 0 % Kubient; Above Threshold is 50% Customer / 50% Kubient.\n- Other (Threshold: $ -): Below Threshold is 0 % Customer / 0 % Kubient; Above Threshold is 50% Customer / 50% Kubient.\n\nConditions and exceptions include:\n- Calculations: \"Revenue\" refers to gross revenue actually received less client credits and allowances for returns, without deduction or offset for costs, except for Direct Deals where \"Revenue\" refers to Net Revenue (deducting agreed upon costs for items such as production, photography, video, content creation, and/or media buying).\n- Specific Carve-Outs: Kubient has no right to or interest in revenue generated from Nativo (except for new Direct Deals introduced by Kubient generating Net Revenue), nor any right to or interest in any \"Above Threshold\" Native ad-based revenue generated by Taboola.\n- The contract specifies this revenue share breakdown; it does not set forth a separate \"profit split.\"",
+   "citations_valid": 0.8571428571428571,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 12,
+   "chars": 4231,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly captures the revenue share breakdown, categories, and thresholds specified in the gold clause."
+   }
+  },
+  {
+   "id": "p0098",
+   "type": "scoped_answerable",
+   "category": "Revenue/Profit Sharing",
+   "question": "how are they splitting profits or revenue in the Zounds Hearing manufacturing design marketing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The excerpts do not establish a general profit or revenue splitting arrangement. Instead, Manufacturer pays Subcontractor a \"Product Cost\" (actual manufacturing cost plus a proportional allocation of overhead) plus \"Royalties\" for each product purchased. The only mention of sharing margin or revenue relates to Joint Marketing assistance, where the parties charge a mutually agreed marketing fee that \"[i]n some cases ... will be a percentage of the margin received by the other Party,\" with terms to be agreed in a separate document.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4246,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The specific royalty formulas: for non-rechargeable products, the higher of 80% of Product Cost or $80 per unit; and for rechargeable products, the higher of 100% of Product Cost or $100 per unit."
+    ],
+    "reason": "The answer correctly identifies that the manufacturer pays royalties to the subcontractor instead of a traditional profit split, but it fails to include the specific royalty rates and amounts specified in the gold clause."
+   }
+  },
+  {
+   "id": "p0099",
+   "type": "scoped_answerable",
+   "category": "Revenue/Profit Sharing",
+   "question": "what's the profit or revenue split under the Integrity Funds service agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement does not provide a percentage-based profit or revenue split; instead, proceeds and compensation are allocated as follows:\n- The Fund receives the net asset value used in determining the public offering price applicable to the sale of all Shares purchased from the Fund.\n- Integrity receives the excess, if any, of the sales price (as set forth in the Fund's Registration Statement) over the net asset value of Shares sold by Integrity, as underwriter.\n- The Fund also pays Integrity any distribution and/or service fees applicable to the Shares as authorized by the Shareholder Services Plan (the \"Plan\") adopted under Rule 12b-1 and set forth in the Registration Statement.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4401,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately conveys the exact terms of the gold clause regarding Integrity's compensation, noting that it receives the excess of the sales price over the net asset value of the shares sold."
+   }
+  },
+  {
+   "id": "p0100",
+   "type": "scoped_answerable",
+   "category": "Revenue/Profit Sharing",
+   "question": "whats the rev share or profit split look like in the Smart Rx Systems distributor agreement",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under Section 4.1 and related provisions, the revenue share and profit split terms are as follows:\n\n1. Master Distributor Override (MDO): Company pays Distributor (or its Assignee) 10% of the Master Distributor Override (defined as Total Revenue per Customer Kiosk Location collected by SRXS from third-party payors and patient cash payments). This 10% is payable only if EBITDA is positive and exceeds 10% of the revenue. If EBITDA is positive but there is a shortage of funds compared to the 10% of revenue, Distributor takes less than 10%. If EBITDA is negative, no payments are made to Distributor.\n\n2. Balance / Net Income Split: Following MDO (the preceding text is not fully provided in the excerpts), \"[t]he balance is then split 40%/60% to A3 Development Group, LLC and Smart RX Systems, Inc. respectively.\" Net Income is defined as total Customer revenue collections less all incurred expenses (the distributable cash generated by each Customer location), and follows the payment policy in Section 4.1.\n\n3. FHP Revenues / Stark Law Carve-Out: Where the Parties cannot share FHP revenues with Healthcare Facility Investors subject to applicable Stark Laws, Company and A3 Development Group, LLC \"shall share in the EBITDA on a 60/40 basis respectfully.\"\n\n4. Post-Termination: Distributor continues to receive Net Income per Customer location for as long as Customer continues to utilize the Products.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4364,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "management fee of 40% of Net Income paid to the Distributor for each Customer Kiosk contracted and implemented",
+     "definition of Net Income as EBITDA less percentage paid to the client"
+    ],
+    "reason": "The answer fails to mention the 40% management fee of Net Income payable to the Distributor and provides a definition of Net Income that contradicts the gold clause."
+   }
+  },
+  {
+   "id": "p0101",
+   "type": "scoped_answerable",
+   "category": "Revenue/Profit Sharing",
+   "question": "how do profits or revenue get split under the Niceltd outsourcing contract?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The excerpts do not describe a general revenue or profit split for the overall outsourcing contract. However, when Contractor assists NICE in selling its dead inventory (which is not included in APPENDIX F) using its international supply chain, the proceeds from those sales are shared as follows: 10% Contractor, 90% NICE.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4243,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer perfectly captures the profit split details for the sale of dead inventory as described in the gold clause."
+   }
+  },
+  {
+   "id": "p0102",
+   "type": "scoped_answerable",
+   "category": "Liquidated Damages",
+   "question": "any liquidated damages mentioned in the Ofgbancorp outsourcing contract?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes, liquidated damages are mentioned in several contexts:\n1. Conversion Delay: Customer recovers liquidated damages (amounts not fully specified in the excerpt), which serve as Customer's sole and exclusive monetary recovery from Metavante for Metavante's failure to complete the Services necessary to have the Commencement Date occur on the Schedule Conversion Date.\n2. Partial Termination: If Customer breaches a specified covenant, it constitutes a partial termination, and Customer must pay Metavante the Termination Fee for the affected Service as liquidated damages and not as a penalty.\n3. Early Termination: Section 9.6 specifies that the Termination Fee payable if the Agreement is terminated prior to expiration of the Term constitutes a reasonable approximation of Metavante's damages and is deemed liquidated damages and not a penalty.\n\nAdditionally, the contract clarifies that a Service Level Credit is a price reduction and is not liquidated damages for failure to meet a Service Level.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4254,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The specific liquidated damages amount of $10,000.00 per month (or portion thereof) for conversion delays."
+    ],
+    "reason": "The answer incorrectly states that the liquidated damages amounts for conversion delays are not fully specified, whereas the gold clause explicitly states the amount is $10,000.00 per month."
+   }
+  },
+  {
+   "id": "p0103",
+   "type": "scoped_answerable",
+   "category": "Liquidated Damages",
+   "question": "are there liquidated damages in the Dynamexinc transportation services agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Section 18.1 provides that if a Party has more than three (3) Monthly Performance Failures in any twelve (12) month period, the defaulting Party must pay a penalty to the non-defaulting Party, which the Parties acknowledge is a \"pre-estimation of damages suffered by the non-defaulting Party due to the current month's Monthly Performance Failure ('Default Month').\" In contrast, for loss, damage, or delay to Freight, Section 6.3 specifies payment of \"actual damages suffered,\" not to exceed the other Party's contractual liability to its customers.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4430,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.6666666666666666,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "the specific calculation of the penalty (equal to five times the non-defaulting party's corporate average yield during the Default Month for each shipment below the performance commitment)"
+    ],
+    "reason": "The answer correctly identifies the existence of liquidated damages and the trigger condition, but omits the specific formula used to calculate the penalty amount."
+   }
+  },
+  {
+   "id": "p0104",
+   "type": "scoped_answerable",
+   "category": "Liquidated Damages",
+   "question": "are there any liquidated damages mentioned in the Suntroncorp maintenance contract?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes, liquidated damages are provided for in Section 4 (\"Specific Performance and Liquidated Damages\"). If a Maintenance Event of Default has occurred and is continuing, and specific performance is not a remedy available to the Agent and the Lenders for any reason, the agreement provides for an agreed liquidated damages amount resulting from the occurrence of such default. The payment of this amount is intended to constitute liquidated damages to the Agent and the Lenders and not a forfeiture or penalty.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4460,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "the specific formula for calculating the liquidated damages (the lesser of the unpaid Required Capital Contribution and the then-outstanding balance of the Obligations)"
+    ],
+    "reason": "The answer correctly identifies that liquidated damages are provided for, but fails to mention the specific formula used to calculate them as detailed in the gold clause."
+   }
+  },
+  {
+   "id": "p0105",
+   "type": "scoped_answerable",
+   "category": "Liquidated Damages",
+   "question": "does the Niceltd outsourcing contract have liquidated damages in it?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Section 5.3 of the Agreement contains liquidated damages provisions: any delay from the Due Date of a certain Product in a certain Quarter entitles NICE to liquidated damages (including \"One percent (1%) of the Product Price for a delay of 3 to 5 Days\"), capped at a total not to exceed 5% of the Product Price. Furthermore, Contractor is entitled to reimbursement of liquidated damages already paid for delay in the previous Quarter if it complies with the Due Dates for two immediately consecutive Quarters without any delay.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4312,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.5555555555555556,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately confirms the presence of liquidated damages and correctly summarizes the key terms, rates, caps, and reimbursement conditions from the gold clause."
+   }
+  },
+  {
+   "id": "p0106",
+   "type": "scoped_answerable",
+   "category": "Liquidated Damages",
+   "question": "any liquidated damages mentioned in the Zounds Hearing manufacturing design marketing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. Under Section 15.9, each Party agrees that if it violates the provisions of Section 15.9, it will pay to the other Party as liquidated damages, and not as a penalty, an amount equal to one hundred times (100 X) of any such employee's then-current base annual salary (the specific underlying terms of Section 15.9 are not set forth in the excerpts).",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4248,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and completely conveys the substance of the gold clause, including the specific liquidated damages amount and conditions."
+   }
+  },
+  {
+   "id": "p0107",
+   "type": "scoped_answerable",
+   "category": "Liquidated Damages",
+   "question": "any liquidated damages in the Mplxlp transportation services agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Yes. The Agreement provides that the \"Construction Cost Reimbursement\" shall be deemed liquidated damages (and not a penalty), representing a reasonable amount of liquidated damages in light of the anticipated or actual harm caused by Shipper's termination of the Agreement as stated, the difficulties of proof of loss, and the inconvenience or non-feasibility of otherwise obtaining an adequate remedy. The payment of this amount is MPL's sole and exclusive remedy for such termination by Shipper. Additionally, Shipper remains responsible for the Construction Cost Reimbursement provided for in Section 10.5 if it cannot reach and execute a commodity supply agreement within the required timeframe.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4316,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The specific triggers for the liquidated damages (Shipper failing to notify MPL within 180 days of the Project's in-service date or MPL being unsuccessful in obtaining additional volume commitments)",
+     "The calculation of the Construction Cost Reimbursement (pro rata portion of actual and committed Construction Costs plus a 10% administrative fee)"
+    ],
+    "reason": "The answer correctly identifies that the Construction Cost Reimbursement constitutes liquidated damages, but it omits the specific triggers, the 180-day period, and the calculation details (including the 10% administrative fee) mentioned in the gold clause."
+   }
+  },
+  {
+   "id": "p0108",
+   "type": "scoped_answerable",
+   "category": "Volume Restriction",
+   "question": "does the Cardlytics maintenance agreement (no. 1) have any volume limits?",
+   "scope": "resolved",
+   "status": "not_found",
+   "answer": "The provided excerpts do not contain information about whether the maintenance agreement includes any volume limits.",
+   "citations_valid": null,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4497,
+   "retrieval_hit": false,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "not_found",
+    "abstained": true
+   }
+  },
+  {
+   "id": "p0109",
+   "type": "scoped_answerable",
+   "category": "Volume Restriction",
+   "question": "Kitov Pharma manufacturing agreement are there any volume limits or restrictions?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, Kitov's written purchase orders must meet \"the Minimum Order Requirements\" (Section 3.3.1), and Section 1.4 specifies that the Batch size for the Product is \"**** tablets\" (redacted). The provided excerpts do not contain the specific details of the Minimum Order Requirements, nor do they state whether any maximum volume limits or other restrictions apply.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4429,
+   "retrieval_hit": false,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.0,
+    "qualifier_recall": 0.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "incorrect",
+    "missing": [
+     "Orders for Packaging materials shall not exceed the forecasted demand of such materials for the next following twelve (12) months."
+    ],
+    "reason": "The answer incorrectly states that the agreement does not specify whether any maximum volume limits apply, whereas the gold clause explicitly limits packaging material orders to the forecasted demand for the next 12 months."
+   }
+  },
+  {
+   "id": "p0110",
+   "type": "scoped_answerable",
+   "category": "Volume Restriction",
+   "question": "any volume limits or caps in the Mplxlp transportation services agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The excerpts specify the following limits and caps relating to capacity and volume commitments:\n\n1. Unsubscribed Capacity: Capacity not subscribed to during the binding open season that may be made available for additional volume commitments is capped at \"not to exceed 90% of Project Capacity\", to the extent permitted by Governmental Authority.\n2. Expansion Capacity: The amount of expansion capacity available for volume commitments under Section 6.6 \"shall not exceed ninety percent (90%) of the total expansion capacity.\"\n3. Expansion Allocation Limit: A shipper's Expansion Volume Commitment can be limited to \"the Shipper's pro-rata share of the expansion capacity available for committed volumes, which shall be calculated by multiplying (1) the Shipper's Proportionate Share, times (2) the expansion capacity available for committed volumes\".\n\nThe excerpts also reference a \"Monthly Commitment\" and \"Quarterly Volume Commitment\" (initially submitted on Exhibit C), but the specific quantitative volumes or caps for those commitments are not disclosed in the excerpts.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4379,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The provision allowing the Shipper to apply Prepaid Transportation Credits against amounts due if deliveries exceed the Quarterly Volume Commitment."
+    ],
+    "reason": "The answer correctly identifies the 90% expansion capacity limit but omits the rule regarding the application of Prepaid Transportation Credits when deliveries exceed the Quarterly Volume Commitment."
+   }
+  },
+  {
+   "id": "p0111",
+   "type": "scoped_answerable",
+   "category": "Volume Restriction",
+   "question": "any volume caps or limits in the West Pharmaceutical Services supply agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement includes the following volume terms and limits:\n\n1. Quantity table: The contract specifies \"Minimum\" and \"Maximum\" quantities in Metric Tons / Year for years 2019 through 2023, though the specific numeric values are redacted in the excerpts ([*****]), with one item designated as \"not defined\".\n2. Seller availability limit: \"Except as otherwise provided in this Agreement, and without regard to any course of dealing between the parties: (1) Seller shall not be obligated to sell or deliver any quantity of product(s) covered hereby ('Product') beyond the amount, if any, which in Seller's sole judgment, is available for such purpose as of the proposed date of shipment to Buyer\".\n3. Order minimums and configurations: \"Seller reserves the right to set minimums and/or premiums or to reject orders for unusual configurations, sizes and folds\".\n4. Delivery variance tolerance: \"[A]n overrun or underrun of up to ten percent (10%) shall constitute due performance of any order\".",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4430,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 0.4,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The provision allowing the Buyer to request purchases exceeding the maximum annual limits, subject to the Seller's sole discretion."
+    ],
+    "reason": "The answer correctly identifies the minimum and maximum quantity limits for 2019-2023, but fails to mention the clause allowing the Buyer to request amounts exceeding the maximum limits at the Seller's discretion."
+   }
+  },
+  {
+   "id": "p0112",
+   "type": "scoped_answerable",
+   "category": "Volume Restriction",
+   "question": "does the Verticalnetinc maintenance and support agreement have any volume limits?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement references volume and personnel limits:\n\n1. Authorized personnel: The number of Converge Support Personnel who may communicate Problem Reports and Support Requests to VNE \"will not exceed seven persons without VNE's prior approval.\"\n\n2. Service allocation: The agreement references a \"Quarterly Allocation for such quarter,\" noting that VNE must provide all Maintenance and Support Services for Problem Reports (but not Support Requests) reported during the quarter, as well as Maintenance Updates released during that quarter, regardless of whether it causes VNE to exceed the Quarterly Allocation. The excerpts do not contain the specific volume, hours, or terms defining the Quarterly Allocation.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4341,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies the limit on the number of Converge Support Personnel (not exceeding seven persons without VNE's prior approval) as stated in the gold clause."
+   }
+  },
+  {
+   "id": "p0113",
+   "type": "scoped_answerable",
+   "category": "Volume Restriction",
+   "question": "any volume limits in the Netgear distributor agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The excerpts do not specify an overall maximum purchase volume limit, but they establish the following volume-related restrictions:\n\n1. Minimum/Standard Lot Sizes: Products must be ordered in the minimum and/or standard lot size quantities specified in the Price Schedule. Orders for less than minimum or non-standard lot size quantities of any Product may be rejected at NETGEAR's discretion.\n2. Product Return Limits: The total value of returned Products cannot exceed [*] of the Net Shipments invoiced by NETGEAR for all Products, [*], during the [*] immediately preceding each specified date.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 14,
+   "chars": 4365,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer correctly identifies the volume limit on returned products as specified in the gold clause, along with some additional context."
+   }
+  },
+  {
+   "id": "p0114",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "what kind of license rights are granted in the Scansource distributor agreement (no. 1)?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, Distributor's license rights include:\n- Use of Software: Distributor's use of Software is governed by the terms in Exhibit C (End User License Agreement (\"EULA\")), with references to \"Customer\" or \"You\" referring to Distributor (the specific terms of Exhibit C are not provided in the excerpts).\n- Software received via services: Distributor is licensed to distribute Software received as a result of services provided under the agreement \"only on Product covered under the services and subject to the terms and conditions of this Agreement and the Software license granted with the original acquisition.\"\n- Non-exclusivity: The agreement does not grant an exclusive right to purchase or sell Products.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4484,
+   "retrieval_hit": false,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "the right to use Cisco's name, logo, trademarks, and other marks (Marks) for proper purposes in the sale of Cisco Products and Services to End Users"
+    ],
+    "reason": "The answer correctly identifies the non-exclusive nature of the agreement but completely omits the grant of rights to use Cisco's trademarks, logos, and marks, while introducing software license details not found in the gold clause."
+   }
+  },
+  {
+   "id": "p0115",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "what license rights are given under the Verticalnetinc maintenance and support agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, the following license rights and terms are specified:\n\n1. License Granted to Vert: Except as otherwise agreed in writing, Converge, to the extent it has the legal right to do so, grants Vert an irrevocable, perpetual, world-wide, non-exclusive right and license to use, load, store, transmit, execute, copy, market, distribute (in any medium or distribution technology whatsoever, known or unknown), and display.\n\n2. License Rights of Converge:\n- Maintenance Updates: The scope of Converge's license rights to all Maintenance Updates is governed by the Subscription License Agreement. Except as may be set forth in that agreement, Vert has no obligation to deliver Source Code or grant Converge any license to use the Source Code form of any Maintenance Update.\n- Converge-Requested Enhancements: The scope of Converge's license rights to each Converge-Requested Enhancement is as set forth in the Subscription License Agreement and, if relevant, the applicable Final SOW. Except as may be set forth in the Subscription License Agreement or as otherwise expressly agreed in writing, Vert has no obligation to deliver Source Code or grant Converge any license to use the Source Code form.\n\nNote: The terms of the Subscription License Agreement and any Final SOW are not included in the provided excerpts.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4414,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "the right to perform and sublicense",
+     "the specific materials licensed (Converge-Independent Materials and Third-Party Materials)",
+     "the formats (both Source Code and Object Code formats)",
+     "the right to make unlimited instantiations thereof for any and all purposes"
+    ],
+    "reason": "The answer correctly identifies the core license grant to Vert but omits several material details, including the specific materials being licensed, the formats, and the rights to perform, sublicense, and make unlimited instantiations."
+   }
+  },
+  {
+   "id": "p0116",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "what licenses get granted under the Upjohn supply / manufacturing agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Customer grants to Manufacturer a non-exclusive license during the Term to use any Customer Property and Customer-Owned Improvements and Developments solely in connection with Manufacturer performing its obligations under the Agreement or the Facility Addendum in accordance with the terms thereof, as applicable. The excerpts do not disclose any other licenses granted between the parties.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4202,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and completely conveys the substance of the gold clause, matching it almost word-for-word."
+   }
+  },
+  {
+   "id": "p0117",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "what licenses get granted under the maintenance agreement with Atn International?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, the following licenses are granted:\n\n1. License from Vendor to AT&T: Vendor grants and promises to grant and have granted to AT&T and its Affiliates a \"royalty-free, nonexclusive, sublicensable, assignable, transferable, irrevocable, perpetual, world- wide license in and to any applicable Intellectual Property Rights of Vendor to use, copy, modify, distribute, display, perform, import, make, sell, offer to sell\".\n\n2. Licenses from AT&T to Vendor:\n- Limited License: As the sole exception to AT&T's reservation of rights, AT&T grants Vendor a \"limited, nonexclusive, non-transferable license (that shall automatically terminate upon the termination or expiration of this Agreement), under any rights owned by AT&T\" (the specific end of this clause is not fully contained in the excerpts).\n- AT&T Derived Data License: AT&T grants Vendor a license to \"access, use, and copy the AT&T Derived Data, with no right to grant sublicenses, solely for the performance of Vendor's obligations during the Term of this Agreement and solely in compliance with AT&T's privacy policies, including obligations relating to Customer Information.\"\n\nOtherwise, \"[e]xcept as provided in Section 3.29, no license, express or implied, is granted under this Agreement to Vendor for any patent, trademark, copyright, trade secret or any other intellectual property or application therefor which is now or may hereafter be owned by AT&T or its Affiliates.\"",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 15,
+   "chars": 4441,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 0.5,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "The scope of the Vendor-to-AT&T license, specifically that it applies to Intellectual Property Rights of Vendor or any third party necessary to operate the Cell Sites or receive the full benefit of the Work.",
+     "The scope of the limited license from AT&T to Vendor, specifically that it is to use AT&T Provided Items and Paid-For Development solely as instructed and to the extent necessary to perform obligations."
+    ],
+    "reason": "The answer correctly identifies the types of licenses granted but leaves out material details regarding the scope and purpose of both the Vendor-to-AT&T license and the limited AT&T-to-Vendor license."
+   }
+  },
+  {
+   "id": "p0118",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "what license rights are granted in the distributor agreement for Innerscope Hearing Technologies?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "Under the agreement, Erchonia grants Distributor the following license rights:\n\n1. Product License: Subject to the agreement's terms, an exclusive, non-transferable right and license to promote, distribute, and sell the Products identified in Exhibit A to the type of customer specified in Exhibit B and only within the Territory specified in Exhibit B. Distributor must only distribute or sell the Products to customers who are licensed health care professionals and meet the other requirements in Exhibit B (neither Exhibit A nor Exhibit B is included in the excerpts).\n\n2. Trademark License: During the term of the agreement, a non-exclusive, non-transferable license to use Erchonia's Trademarks for advertising and promotion of Products, subject to quality standards defined by Erchonia that are reasonable and no greater than those Erchonia uses for its own advertising and promotion.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4374,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "qualifier_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "correct",
+    "missing": [],
+    "reason": "The answer accurately and comprehensively conveys all the license rights and restrictions granted in the gold clause, including the product license, customer restrictions, and trademark license."
+   }
+  },
+  {
+   "id": "p0119",
+   "type": "scoped_answerable",
+   "category": "License Grant",
+   "question": "what license rights are being granted in the Gpaq Acquisition service agreement?",
+   "scope": "resolved",
+   "status": "answered",
+   "answer": "The agreement contains mutual trademark license grants, as well as a grant of sponsorship rights:\n\n1. Grant by HOF Entities to Constellation:\n- Trademark License: The HOF Entities grant Constellation a nonexclusive, nontransferable, royalty-free license to use the marks listed on Exhibit F (\"HOF Entity Marks\") in the United States or online during the Term solely in connection with Constellation's use and promotion of designations on Exhibit E in connection with commercial activations (with clauses (ii) and (iii) omitted from the excerpts). Pass-through rights or third-party use are expressly prohibited, except (x) to Constellation's subsidiaries and brands for use consistent with clauses (i) through (iii), or (y) with the express written consent of the HOF Entities.\n- Sponsorship Rights: The HOF Entities grant Constellation, for the entire Term (unless otherwise set forth on Exhibit E), the sponsorship rights, advertising rights, and other benefits described on Exhibit E.\n\n2. Grant by Constellation to HOF Entities:\n- Trademark License: Constellation grants the HOF Entities a nonexclusive, nontransferable, royalty-free license to use the marks set forth on Exhibit G (\"Constellation's Marks\") in the United States or online throughout the Term solely in connection with the Sponsorship Rights and the advertising and promotion of the Village (including musical, athletic, or other live performance events). Pass-through rights or third-party use are prohibited without Constellation's express written consent, except where sublicensing is necessary or desirable to provide for the Sponsorship Rights and/or Village advertising and promotion.",
+   "citations_valid": 1.0,
+   "flags": [],
+   "guard": [],
+   "n_blocks": 13,
+   "chars": 4460,
+   "retrieval_hit": true,
+   "source": "paraphrase_llm",
+   "det": {
+    "status": "answered",
+    "abstained": false,
+    "key_number_recall": 1.0,
+    "unsupported_numbers": 0
+   },
+   "judge": {
+    "verdict": "partial",
+    "missing": [
+     "B2B-related and B2C-related marketing activities approved by the HOF Entities (for the HOF Entity Marks license)",
+     "use in connection with the name of the Center for Excellence and/or any Co-Branded Center for Excellence Logos (for the Constellation's Marks license)"
+    ],
+    "reason": "The answer correctly identifies the mutual trademark license grants but omits specific permitted uses/qualifiers for both licenses, such as B2B/B2C marketing activities and the Center for Excellence branding."
+   }
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+[
+ {
+  "split": "dev",
+  "rewrite": "none",
+  "budget": 3000,
+  "n": 60,
+  "hit": 0.633,
+  "coverage": 0.496,
+  "avg_chars": 2846
+ },
+ {
+  "split": "dev",
+  "rewrite": "none",
+  "budget": 4500,
+  "n": 60,
+  "hit": 0.65,
+  "coverage": 0.533,
+  "avg_chars": 4351
+ },
+ {
+  "split": "dev",
+  "rewrite": "none",
+  "budget": 6000,
+  "n": 60,
+  "hit": 0.65,
+  "coverage": 0.547,
+  "avg_chars": 5872
+ },
+ {
+  "split": "dev",
+  "rewrite": "none",
+  "budget": 8000,
+  "n": 60,
+  "hit": 0.683,
+  "coverage": 0.589,
+  "avg_chars": 7852
+ },
+ {
+  "split": "dev",
+  "rewrite": "append",
+  "budget": 3000,
+  "n": 60,
+  "hit": 0.8,
+  "coverage": 0.672,
+  "avg_chars": 2849
+ },
+ {
+  "split": "dev",
+  "rewrite": "append",
+  "budget": 4500,
+  "n": 60,
+  "hit": 0.817,
+  "coverage": 0.719,
+  "avg_chars": 4331
+ },
+ {
+  "split": "dev",
+  "rewrite": "append",
+  "budget": 6000,
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.751,
+  "avg_chars": 5841
+ },
+ {
+  "split": "dev",
+  "rewrite": "append",
+  "budget": 8000,
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.762,
+  "avg_chars": 7827
+ },
+ {
+  "split": "dev",
+  "rewrite": "desc_only",
+  "budget": 3000,
+  "n": 60,
+  "hit": 0.817,
+  "coverage": 0.682,
+  "avg_chars": 2849
+ },
+ {
+  "split": "dev",
+  "rewrite": "desc_only",
+  "budget": 4500,
+  "n": 60,
+  "hit": 0.85,
+  "coverage": 0.75,
+  "avg_chars": 4327
+ },
+ {
+  "split": "dev",
+  "rewrite": "desc_only",
+  "budget": 6000,
+  "n": 60,
+  "hit": 0.867,
+  "coverage": 0.786,
+  "avg_chars": 5821
+ },
+ {
+  "split": "dev",
+  "rewrite": "desc_only",
+  "budget": 8000,
+  "n": 60,
+  "hit": 0.883,
+  "coverage": 0.807,
+  "avg_chars": 7812
+ },
+ {
+  "split": "dev",
+  "rewrite": "append+oracle_type",
+  "budget": 3000,
+  "n": 60,
+  "hit": 0.8,
+  "coverage": 0.681,
+  "avg_chars": 2848
+ },
+ {
+  "split": "dev",
+  "rewrite": "append+oracle_type",
+  "budget": 4500,
+  "n": 60,
+  "hit": 0.817,
+  "coverage": 0.729,
+  "avg_chars": 4338
+ },
+ {
+  "split": "dev",
+  "rewrite": "append+oracle_type",
+  "budget": 6000,
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.756,
+  "avg_chars": 5843
+ },
+ {
+  "split": "dev",
+  "rewrite": "append+oracle_type",
+  "budget": 8000,
+  "n": 60,
+  "hit": 0.833,
+  "coverage": 0.76,
+  "avg_chars": 7826
+ }
+]

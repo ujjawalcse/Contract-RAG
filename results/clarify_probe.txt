@@ -1,0 +1,23 @@
+PASS  expected resolved    got resolved -> Sonos, Inc.                                      | What's the termination notice in Sonos' manufacturing contract?
+PASS  expected resolved    got resolved -> VAPOTHERM, INC.                                  | Does the Vapotherm deal have an exclusivity clause?
+PASS  expected resolved    got resolved -> ELECTRAMECCANICA VEHICLES CORP.                  | Under Electrameccanica Vehicles Corp's agreement, who pays for insurance?
+PASS  expected resolved    got resolved -> LIMEENERGYCO                                     | lime energy distributor agreement governing law
+PASS  expected resolved    got resolved -> Atn International Inc                            | ATN International maintenance agreement renewal
+PASS  expected resolved    got resolved -> Apollo Endosurgery                               | Apollo Endosurgery warranty period?
+PASS  expected resolved    got resolved -> Reynolds Consumer Products Inc                   | Reynolds supply agreement insurance requirements
+PASS  expected resolved    got resolved -> Azul Sa                                          | Azul maintenance agreement no. 2 renewal term
+PASS  expected clarify     got clarify (no_contract_specified, 142 cand.)                   | What's the notice period?
+PASS  expected clarify     got clarify (no_contract_specified, 142 cand.)                   | Can they terminate early?
+PASS  expected clarify     got clarify (no_contract_specified, 22 cand.)                    | Who is liable if the supplier delivers late?
+PASS  expected clarify     got clarify (no_contract_specified, 142 cand.)                   | What is the liability cap under this contract?
+PASS  expected clarify     got clarify (no_contract_specified, 142 cand.)                   | Is the company allowed to assign the agreement?
+PASS  expected clarify     got clarify (several_agreements_of_same_type, 4 cand.)           | Which Cardlytics maintenance agreement allows audits?
+PASS  expected clarify     got clarify (several_agreements_of_same_type, 4 cand.)           | What is the governing law in the Scansource distributor agreement?
+PASS  expected clarify     got clarify (company_has_multiple_agreements, 5 cand.)           | Bellring Brands agreement warranty terms
+PASS  expected clarify     got clarify (company_has_multiple_agreements, 2 cand.)           | Reynolds Consumer Products - what insurance is required?
+PASS  expected corpus_wide got corpus_wide (portfolio_wide_question, 0 cand.)               | Which contracts in our portfolio contain non-compete clauses?
+PASS  expected corpus_wide got corpus_wide (portfolio_wide_question, 0 cand.)               | Show me all of our supply agreements with uncapped liability
+PASS  expected clarify     got clarify (multiple_companies, 2 cand.)                        | Compare Sonos and Vapotherm on termination for convenience
+FAIL  expected resolved    got clarify (no_contract_specified, 142 cand.)                   | Electromeccanica insurance requirements
+
+20/21 probes behave as intended
