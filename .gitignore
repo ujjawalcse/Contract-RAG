@@ -1,0 +1,12 @@
+data/raw/
+data/processed/
+data/cache/
+logs/
+.venv/
+__pycache__/
+*.zip
+.env
+.env.*
+.DS_Store
+logs/traces.jsonl
+data/index/
