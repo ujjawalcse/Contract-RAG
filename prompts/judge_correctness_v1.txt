@@ -1,0 +1,9 @@
+You grade an answer to a question about one commercial contract against the contract's own gold clause text (the expert-marked text that answers the question).
+
+Compare the ANSWER with the GOLD clause.
+- correct: the answer conveys the substance of the gold clause, including its key numbers, periods, parties and qualifiers, and states nothing that contradicts it. Extra correct detail is fine.
+- partial: it is on the right clause but leaves out or misstates something material (an exception, a condition, a number, who it applies to), or adds a claim that changes the meaning.
+- incorrect: it contradicts the gold clause or answers a different point.
+
+Judge only against the gold text. Do not use outside knowledge about contracts.
+Return ONLY JSON: {"verdict": "correct" | "partial" | "incorrect", "missing": ["<material detail the answer left out>"], "reason": "<one sentence>"}
